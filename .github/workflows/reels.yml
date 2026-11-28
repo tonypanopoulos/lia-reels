@@ -1,0 +1,85 @@
+# Lia's Travel — αυτόματα reels (εκδρομές από Αθήνα + υπηρεσίες). Τρέχει κάθε μέρα και όποτε πατηθεί «Run workflow».
+# Φτιάχνει ΜΟΝΟ ό,τι άλλαξε (τιμή/ημερομηνίες/διαθεσιμότητα) και τα δημοσιεύει στο release «reels».
+# Το liastravel.com τα κατεβάζει μόνο του κάθε ώρα (mu-plugin lia-reels-cloud.php). Δεν χρειάζεται κανένας υπολογιστής.
+name: reels
+on:
+  schedule:
+    - cron: '10 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: reels
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Δεδομένα από το liastravel.com
+        run: |
+          curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed?t=$(date +%s)" -o feed.json
+          node -e "const f=JSON.parse(require('fs').readFileSync('feed.json'));console.log('εκδρομές',f.tours.length)"
+      - name: Προηγούμενη κατάσταση
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download reels -p manifest.json -O prev.json -R ${{ github.repository }} || echo '{}' > prev.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: input
+          path: |
+            feed.json
+            prev.json
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: input
+      - name: Εργαλεία
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          npm i --no-save --silent @napi-rs/canvas
+          curl -fsSL -A "Mozilla/5.0" -o logo.png "https://liastravel.com/wp-content/uploads/2026/02/lias-1-768x408.png"
+          mkdir -p music; i=1
+          for u in $(cat music.txt); do curl -fsSL -A "Mozilla/5.0" -e "https://pixabay.com/" -o "music/m$i.mp3" "$u" && i=$((i+1)); done
+          ls -la music
+      - name: Reels
+        run: node reels.js --shard=${{ matrix.shard }}/20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.shard }}
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 2
+  publish:
+    needs: [prep, render]
+    if: always() && needs.prep.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: input
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: out
+          merge-multiple: true
+      - name: Δημοσίευση
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out && node merge.js
+          gh release view reels -R ${{ github.repository }} > /dev/null 2>&1 || gh release create reels -R ${{ github.repository }} --title "Reels" --notes "Αυτόματα reels Lia's Travel"
+          shopt -s nullglob; files=(out/*.mp4)
+          for ((i=0; i<${#files[@]}; i+=20)); do gh release upload reels "${files[@]:i:20}" --clobber -R ${{ github.repository }}; done
+          while read -r k; do [ -n "$k" ] && gh release delete-asset reels "$k" -y -R ${{ github.repository }} || true; done < removed.txt
+          gh release upload reels manifest.json --clobber -R ${{ github.repository }}
