@@ -62,7 +62,8 @@
    "Καμπίνες για κάθε προϋπολογισμό",
    "Εξυπηρέτηση στα ελληνικά"
   ],
-  "target": "social/videos/E-krouazieres-el.mp4"
+  "target": "social/videos/E-krouazieres-el.mp4",
+  "own": true
  },
  {
   "slug": "visa",

@@ -4,7 +4,7 @@
    (φίλτρο στο site) · λογότυπο/κείμενα στη ζώνη ασφαλείας · κλείσιμο με το λογότυπο που σχεδιάζεται · μουσική. */
 const fs = require('fs'), path = require('path');
 const R = require('./render'), V = require('./video');
-const STYLE = 'v6';
+const STYLE = 'v7';
 const arg = k => (process.argv.find(a => a.startsWith('--' + k + '=')) || '').split('=')[1];
 const [SK, SN] = (arg('shard') || '0/1').split('/').map(Number);
 const feed = JSON.parse(fs.readFileSync('feed.json', 'utf8'));
@@ -63,7 +63,20 @@ async function clipsOf(urls) {
 (async () => {
   const tmp = path.join(R.CACHE, 'tmp'); fs.mkdirSync(tmp, { recursive: true });
   const baseF = await R.base(path.join(tmp, 'base.png')), OUTV = await require('./outro')();
-  const SVCS = JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf8')).map(s => ({ ...s, clips: (feed.svc || {})['svc-' + s.slug] || [] }));
+  /* Υπηρεσίες: 4 αληθινά πλάνα από 4 ΔΙΑΦΟΡΕΤΙΚΟΥΣ προορισμούς (όχι 4 πλάνα αεροπλάνου). Εξαίρεση: own:true (π.χ. κρουαζιέρες). */
+  const pool = feed.tours.filter(t => (t.clips || []).length >= 3), seenQ = new Set();
+  const pickMix = (s, i) => {
+    const fest = /Χριστ|Πρωτοχρ|Θεοφ|Ρεβεγ|Γιορτ/;
+    const cand = s.slug === 'promo-christmas' ? [...pool.filter(t => fest.test(t.title)), ...pool] : pool;
+    const out = []; let k = s.slug === 'promo-christmas' ? 0 : (i * 37) % Math.max(1, cand.length);
+    for (let n = 0; n < cand.length && out.length < 6; n++, k = (k + 13) % cand.length) {
+      const t = cand[k], q = t.clips[0]; if (seenQ.has(q)) continue;
+      const head = t.title.split(/\s+[–—-]\s+|,|\(/)[0]; if (seenQ.has(head)) continue;
+      seenQ.add(q); seenQ.add(head); out.push(t.clips[(i + n) % t.clips.length]);
+    }
+    return out;
+  };
+  const SVCS = JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf8')).map((s, i) => ({ ...s, clips: s.own ? ((feed.svc || {})['svc-' + s.slug] || []) : pickMix(s, i) }));
   const jobs = [...SVCS.map(s => ({ kind: 'svc', key: 'svc-' + s.slug + '-reel.mp4', s })), ...feed.tours.map(t => ({ kind: 'tour', key: t.id + '-reel.mp4', t }))];
   for (const [ix, j] of jobs.entries()) {
     if (ix % SN !== SK) continue;
@@ -76,7 +89,7 @@ async function clipsOf(urls) {
       const out = path.join(R.OUT, j.key);
       const a = j.kind === 'svc' ? s1s(j.s, path.join(tmp, 'a.png')) : s1t(j.t, path.join(tmp, 'a.png'));
       const b = j.kind === 'svc' ? s2s(j.s, path.join(tmp, 'b.png')) : s2t(j.t, path.join(tmp, 'b.png'));
-      V.make(bg, [{ file: baseF, base: 1 }, { file: a, st: 0.2, en: 5.9 }, { file: b, st: 5.9, en: 12.2 }], out, OUTV);
+      V.make(bg, [{ file: baseF, base: 1 }, { file: a, st: 0.2, en: 5.9 }, { file: b, st: 5.9, en: 12.2 }], out, OUTV, ix);
       done[j.key] = j.kind === 'svc' ? { hash, kind: 'svc', target: j.s.target } : { hash, kind: 'tour', id: j.t.id, d: j.t.dates, p: j.t.price };
       console.log(`OK ${j.key} ${((Date.now() - t0) / 1000).toFixed(1)}s`);
     } catch (e) { console.log(`ERR ${j.key}: ${String(e.message || e).slice(0, 300)}`); }
