@@ -92,6 +92,9 @@ async function clipsOf(urls) {
   const baseF = await R.base(path.join(tmp, 'base.png')), OUTV = await require('./outro')();
   /* Υπηρεσίες: πλάνα από προορισμούς που ταιριάζουν στο θέμα (services.json → theme), μόνο ελεγμένα, 4 διαφορετικοί προορισμοί */
   const seenQ = new Set();
+  /* χειροκίνητα διαλεγμένα πλάνα ανά υπηρεσία (services.json → clipIds), από τα ελεγμένα */
+  const URL = {}; for (const t of feed.tours) for (const u of t.clips || []) URL[cid(u)] = u;
+  const byIds = a => a.map(x => URL[x]).filter(Boolean);
   const pickMix = (s, i) => {
     const re = new RegExp(s.theme || '.', 'i'), out = [], heads = new Set();
     const cand = feed.tours.filter(t => re.test(t.title)), rest = feed.tours.filter(t => !re.test(t.title));
@@ -105,7 +108,7 @@ async function clipsOf(urls) {
     }
     return out;
   };
-  const SVCS = JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf8')).map((s, i) => ({ ...s, clips: s.own ? ((feed.svc || {})['svc-' + s.slug] || []) : pickMix(s, i) }));
+  const SVCS = JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf8')).map((s, i) => ({ ...s, clips: s.own ? ((feed.svc || {})['svc-' + s.slug] || []) : s.clipIds ? byIds(s.clipIds) : pickMix(s, i) }));
   const jobs = [...SVCS.map(s => ({ kind: 'svc', key: 'svc-' + s.slug + '-reel.mp4', s })), ...feed.tours.map(t => ({ kind: 'tour', key: t.id + '-reel.mp4', t }))];
   for (const [ix, j] of jobs.entries()) {
     if (ix % SN !== SK) continue;
