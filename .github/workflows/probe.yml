@@ -1,0 +1,22 @@
+# Εργαλείο ελέγχου (για τον Claude): φτιάχνει φύλλα επισκόπησης των πλάνων κάθε εκδρομής στο release «probe».
+name: probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          npm i --no-save --silent @napi-rs/canvas
+          curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed?t=$(date +%s)" -o feed.json
+          node tools/probe.js
+          cp feed.json probe/feed.json
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view probe -R ${{ github.repository }} > /dev/null 2>&1 || gh release create probe -R ${{ github.repository }} --title "Probe" --notes "Έλεγχοι" --prerelease
+          gh release upload probe probe/*.jpg probe/tours.tsv probe/feed.json --clobber -R ${{ github.repository }}
