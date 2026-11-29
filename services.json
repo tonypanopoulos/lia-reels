@@ -10,7 +10,8 @@
    "Ενοικίαση αυτοκινήτου",
    "Ασφάλεια ταξιδιού"
   ],
-  "target": "social/videos/G-atomika-taxidia-el.mp4"
+  "target": "social/videos/G-atomika-taxidia-el.mp4",
+  "theme": "Πορτογαλ|Ιταλ|Ισπαν|Ελβετ|Νορβηγ|Ισλανδ|Σκωτ|Κροατ"
  },
  {
   "slug": "gamilia",
@@ -23,7 +24,8 @@
    "Πτήσεις & μεταφορές",
    "Όλα σε ένα πακέτο"
   ],
-  "target": "social/videos/J-gamilia-el.mp4"
+  "target": "social/videos/J-gamilia-el.mp4",
+  "theme": "Μαλδίβ|Μπαλί|Μαυρίκ|Σεϋχ|Ζανζιβ|Πουκέτ|Καραϊβ|Χαβάη|Σρι Λάνκα|Φιλιππίν|Ταϊλάνδ"
  },
  {
   "slug": "epaggelmatika",
@@ -36,7 +38,8 @@
    "Ομαδικά & εταιρικά ταξίδια",
    "Τιμολόγιο για την εταιρεία"
   ],
-  "target": "social/videos/K-epaggelmatika-el.mp4"
+  "target": "social/videos/K-epaggelmatika-el.mp4",
+  "theme": "Λονδίν|Νέα Υόρκη|Ντουμπάι|Σιγκαπούρ|Μιλάνο|Τόκιο|Χονγκ|Σανγκάη|Φρανκφ|Βερολίν"
  },
  {
   "slug": "xenodoxeia",
@@ -49,7 +52,8 @@
    "Εξυπηρέτηση στα ελληνικά",
    "Πόντοι σε κάθε κράτηση"
   ],
-  "target": "social/videos/D-ksenodoxeia-el.mp4"
+  "target": "social/videos/D-ksenodoxeia-el.mp4",
+  "theme": "Μαλδίβ|Ντουμπάι|Μπαλί|Κυανή|Ριβιέρα|Μονακό|Αμάλφι|Σαντορ|Κάπρι"
  },
  {
   "slug": "krouazieres",
@@ -76,7 +80,8 @@
    "Βιετνάμ · Μπαλί · Τανζανία",
    "Έγκριση συνήθως σε 3–5 ημέρες"
   ],
-  "target": "social/videos/N-visa-el.mp4"
+  "target": "social/videos/N-visa-el.mp4",
+  "theme": "ΗΠΑ|Νέα Υόρκη|Καναδ|Αυστραλ|Λονδίν|Βιετνάμ|Μπαλί|Τανζαν|Ινδία|Κένυα"
  },
  {
   "slug": "dorokarta",
@@ -89,7 +94,8 @@
    "Για εκδρομή ή ταξίδι της επιλογής τους",
    "Ένα δώρο που θυμούνται για πάντα"
   ],
-  "target": "social/videos/I-dorokarta-el.mp4"
+  "target": "social/videos/I-dorokarta-el.mp4",
+  "theme": "Παρίσι|Βενετ|Πράγα|Βιέννη|Ρώμη|Φλωρεντ|Άμστερνταμ"
  },
  {
   "slug": "travel-savings",
@@ -102,7 +108,8 @@
    "Χωρίς βάρος στο τέλος",
    "Ρωτήστε μας πώς λειτουργεί"
   ],
-  "target": "social/videos/B-koumparas-el.mp4"
+  "target": "social/videos/B-koumparas-el.mp4",
+  "theme": "Ιαπων|Νέα Υόρκη|Ισλανδ|Νορβηγ|Αυστραλ|Περού|Μαλδίβ|Παταγον"
  },
  {
   "slug": "loyalty-club",
@@ -115,7 +122,8 @@
    "Δώρο γενεθλίων",
    "Πρώτοι στις νέες εκδρομές"
   ],
-  "target": "social/videos/C-loyalty-club-el.mp4"
+  "target": "social/videos/C-loyalty-club-el.mp4",
+  "theme": "Ελβετ|Άμστερνταμ|Βαρκελών|Λισαβ|Πόρτο|Κωνσταντινούπ|Βουδαπέστ"
  },
  {
   "slug": "doseis",
@@ -128,7 +136,8 @@
    "Πόντοι Bonus Alpha Bank",
    "Πληρωμή με κάρτα στο γραφείο ή online"
   ],
-  "target": "social/videos/H-pliromes-el.mp4"
+  "target": "social/videos/H-pliromes-el.mp4",
+  "theme": "Ταϊλάνδ|Αίγυπτ|Μαρόκ|Ιορδαν|Ιαπων|Βιετνάμ|Ινδία|Κίνα"
  },
  {
   "slug": "promo-christmas",
@@ -142,6 +151,7 @@
    "Όλες οι εκδρομές στο liastravel.com"
   ],
   "target": "promo-christmas.mp4",
-  "head": "ΤΙ ΣΑΣ ΠΕΡΙΜΕΝΕΙ"
+  "head": "ΤΙ ΣΑΣ ΠΕΡΙΜΕΝΕΙ",
+  "theme": "Χριστουγεννιάτικ|Χριστούγεννα|Πρωτοχρονιά|Λαπωνία|Ροβανιέμι"
  }
 ]
