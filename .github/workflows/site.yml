@@ -1,0 +1,36 @@
+# Αλλαγές κώδικα στο liastravel.com χωρίς υπολογιστή: ό,τι αλλάζει στο site/mu-plugins ελέγχεται (php -l),
+# δημοσιεύεται στο release «site» και το site το περνάει μόνο του (mu-plugin lia-deploy.php, με αυτόματη επαναφορά).
+name: site
+on:
+  push:
+    paths: ['site/**', '.github/workflows/site.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: site
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Έλεγχος PHP
+        run: for f in site/mu-plugins/*.php; do php -l "$f" || exit 1; done
+      - name: Manifest
+        run: |
+          node -e "
+          const fs=require('fs'),c=require('crypto'),d='site/mu-plugins/';
+          const files=fs.readdirSync(d).filter(f=>/^lia-[a-z0-9-]+\.php$/.test(f)).map(n=>({name:n,sha256:c.createHash('sha256').update(fs.readFileSync(d+n)).digest('hex')}));
+          const del=fs.existsSync('site/delete.txt')?fs.readFileSync('site/delete.txt','utf8').split(/\s+/).filter(Boolean):[];
+          fs.writeFileSync('site-manifest.json',JSON.stringify({commit:process.env.GITHUB_SHA,files,delete:del},null,1));
+          console.log(files.map(f=>f.name).join(' '));"
+      - name: Δημοσίευση
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view site -R ${{ github.repository }} > /dev/null 2>&1 || gh release create site -R ${{ github.repository }} --title "Site code" --notes "Κώδικας για liastravel.com (lia-deploy.php)"
+          gh release upload site site/mu-plugins/*.php site-manifest.json --clobber -R ${{ github.repository }}
+      - name: Ενημέρωση site
+        run: |
+          sleep 5
+          curl -fsS --max-time 200 -A "LiasDeploy" "https://liastravel.com/wp-json/lia/v1/deploy?t=$(date +%s)" || echo "Το site θα το πάρει μόνο του μέσα στην ώρα"
