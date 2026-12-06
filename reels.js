@@ -43,9 +43,17 @@ function tourClips(t) {
 /* v9 (6/12/2026 Tony): στυλ Manessis / iYouth — ΜΟΝΟ μία σύντομη λευκή γραμμή κειμένου ανά πλάνο, χωρίς κουτιά/τίτλους/κάρτες,
    χωρίς λογότυπο κατά τη διάρκεια (λογότυπο μόνο στο κλείσιμο), χωρίς μουσική. */
 const MON = ['Ιανουάριο', 'Φεβρουάριο', 'Μάρτιο', 'Απρίλιο', 'Μάιο', 'Ιούνιο', 'Ιούλιο', 'Αύγουστο', 'Σεπτέμβριο', 'Οκτώβριο', 'Νοέμβριο', 'Δεκέμβριο'];
-function shortTitle(t) {
+/* ο κανόνας τίτλου όπως ανέβηκε στις 6/12 — μόνο για να ξαναφτιαχτούν ΜΟΝΟ τα reels που αλλάζει ο τίτλος τους */
+function shortTitleV9(t) {
   let s = String(t).split(/\s*[–—]\s*|\s*-\s+|\s*\(|\s*:\s*|,\s+|\s+με\s+|\s+&\s+|\s+\|\s+/)[0].trim();
   if (s.split(/\s+/).length > 7) s = s.split(/\s+/).slice(0, 7).join(' ');
+  return s;
+}
+/* 6/12/2026 Tony: ποτέ κομμένος τίτλος — χωρίς όριο λέξεων (το κείμενο μικραίνει/αναδιπλώνεται) */
+function shortTitle(t) {
+  let s = String(t).split(/\s*[–—]\s*|\s*-\s+|\s*\(|\s*:\s*|,\s+|\s+με\s+|\s+&\s+|\s+\|\s+/)[0].trim();
+  /* 6/12/2026: όχι σκέτο «Χριστούγεννα» — αν μένει μία λέξη, κρατάμε τον τίτλο ως την επόμενη παύλα/κόμμα (π.χ. «Χριστούγεννα & Σκι στο Κοπαόνικ στη Σερβία») */
+  if (s.split(/\s+/).length < 2) s = String(t).split(/\s*[–—]\s*|\s*-\s+|\s*\(|\s*:\s*|,\s+|\s+\|\s+/)[0].trim();
   return s;
 }
 const MS = ['Ιαν', 'Φεβ', 'Μαρ', 'Απρ', 'Μάι', 'Ιουν', 'Ιουλ', 'Αυγ', 'Σεπ', 'Οκτ', 'Νοε', 'Δεκ'];
@@ -129,7 +137,7 @@ async function clipsOf(urls) {
   for (const [ix, j] of jobs.entries()) {
     if (ix % SN !== SK) continue;
     if (feed._only && !(j.kind === 'svc' ? feed._only.includes(j.s.slug) : feed._only.includes(j.t.id))) continue;
-    const hash = (j.kind === 'svc' ? require('crypto').createHash('md5').update(JSON.stringify(j.s)).digest('hex') : require('crypto').createHash('md5').update(j.t.hash + tourClips(j.t).slice(0, 4).join()).digest('hex')) + STYLE;
+    const hash = (j.kind === 'svc' ? require('crypto').createHash('md5').update(JSON.stringify(j.s)).digest('hex') : require('crypto').createHash('md5').update(j.t.hash + tourClips(j.t).slice(0, 4).join() + (shortTitle(j.t.title) !== shortTitleV9(j.t.title) ? '|t2' : '')).digest('hex')) + STYLE;
     if (prev[j.key] && prev[j.key].hash === hash) { console.log('SKIP', j.key); continue; }
     const t0 = Date.now();
     try {
