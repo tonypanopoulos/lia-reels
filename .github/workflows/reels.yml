@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Δεδομένα από το liastravel.com
         run: |
-          curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed?t=$(date +%s)" -o feed.json
+          curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed-v9?t=$(date +%s)" -o feed.json || curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed?t=$(date +%s)" -o feed.json
           node -e "const f=JSON.parse(require('fs').readFileSync('feed.json'));console.log('εκδρομές',f.tours.length)"
       - name: Προηγούμενη κατάσταση
         env:
@@ -47,6 +47,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
           npm i --no-save --silent @napi-rs/canvas
+          pip3 install --quiet numpy
           curl -fsSL -A "Mozilla/5.0" -o logo.png "https://liastravel.com/wp-content/uploads/2026/02/lias-1-768x408.png"
       - name: Reels
         run: node reels.js --shard=${{ matrix.shard }}/20

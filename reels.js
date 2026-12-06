@@ -27,6 +27,8 @@ function lib() {   /* καλά (ελεγμένα) πλάνα ανά λέξη-π�
   return LIB;
 }
 function tourClips(t) {
+  /* v9 feed: πλάνα της εποχής/περιόδου της εκδρομής (Χριστούγεννα, χειμώνας, άνοιξη…), drone/4K πρώτα */
+  if ((t.clips9 || []).length >= 3) return t.clips9.filter(u => !BAD.has(cid(u)));
   const own = (t.clips || []).filter(u => !BAD.has(cid(u)));
   const good = own.filter(u => GOOD.has(cid(u)));
   if (good.length >= 4) return good;
@@ -59,7 +61,7 @@ function textFrame(text, f, big) {   /* text: γραμμή ή πίνακας γ�
   for (; s >= 40; s -= 2) { ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, R.MAXW - 40)); if (L.length <= Math.max(2, parts.length)) break; }
   if (L.length > 3) { s = 40; ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, R.MAXW - 40)); }
   ctx.font = `${s}px LB`; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-  const lh = s * 1.18, y0 = 1180 - (L.length - 1) * lh / 2;
+  const lh = s * 1.18, y0 = 560 - (L.length - 1) * lh / 2;   /* 6/12 Tony: τίτλος πάνω στο κέντρο */
   ctx.shadowColor = 'rgba(0,0,0,.75)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 3;
   L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
   ctx.shadowBlur = 6; L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
@@ -74,14 +76,27 @@ function svcLines(s) {
   const b = s.bullets || [];
   return [s.title, s.sub, b.slice(0, 2), b.length > 2 ? b.slice(2, 4) : 'Lia\'s Travel · Κιάτο'];
 }
-async function baseGrad(f) {   /* μόνο απαλή σκίαση κάτω για να διαβάζεται το κείμενο — χωρίς λογότυπο */
+async function baseGrad(f) {   /* μόνο απαλή σκίαση πίσω από το κείμενο (πάνω) για να διαβάζεται το κείμενο — χωρίς λογότυπο */
   const c = R.createCanvas(R.W, R.H), ctx = c.getContext('2d');
-  const g = ctx.createLinearGradient(0, 850, 0, 1600); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,.28)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = g; ctx.fillRect(0, 850, R.W, 750); return R.save(c, f);
+  const g = ctx.createLinearGradient(0, 250, 0, 900); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,.28)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 250, R.W, 650); return R.save(c, f);
+}
+/* 6/12/2026 Tony: «όχι κουνημένο βίντεο, μόνο από επαγγελματική κάμερα ή drone» → κάθε πλάνο μετριέται (tools/shake.py)
+   και απορρίπτεται αν τρέμει (χειροκίνητο κινητό) ή αν είναι κάτω από 1080×1920 (θολό). */
+const SHAKE_MAX = 0.35, SHK = {};
+function steady(f) {
+  if (SHK[f] !== undefined) return SHK[f];
+  let ok = false;
+  try {
+    const [w, h] = require('child_process').execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f]).toString().trim().split(',').map(Number);
+    const s = parseFloat(require('child_process').execFileSync('python3', [path.join(__dirname, 'tools', 'shake.py'), f, '4']).toString());
+    ok = w >= 1080 && h >= 1920 && s <= SHAKE_MAX; if (!ok) console.log(`REJECT ${path.basename(f)} ${w}x${h} shake=${s}`);
+  } catch (e) { ok = false; }
+  return (SHK[f] = ok);
 }
 async function clipsOf(urls) {
   const bg = [];
-  for (const u of urls || []) { if (bg.length >= 4) break; const f = await R.dl(u); if (f && !bg.some(b => b.file === f)) bg.push({ file: f }); }
+  for (const u of urls || []) { if (bg.length >= 4) break; const f = await R.dl(u); if (f && !bg.some(b => b.file === f) && steady(f)) bg.push({ file: f }); }
   return bg.length >= 3 ? bg : null;
 }
 (async () => {
