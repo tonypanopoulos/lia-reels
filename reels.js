@@ -47,12 +47,12 @@ function shortTitle(t) {
   if (s.split(/\s+/).length > 7) s = s.split(/\s+/).slice(0, 7).join(' ');
   return s;
 }
+const MS = ['Ιαν', 'Φεβ', 'Μαρ', 'Απρ', 'Μάι', 'Ιουν', 'Ιουλ', 'Αυγ', 'Σεπ', 'Οκτ', 'Νοε', 'Δεκ'];
+/* 6/12/2026 Tony: «όπως ανεβάζει ο Μανέσσης» → «Αναχωρήσεις: Νοε – Ιαν» (με τη σειρά των ημερομηνιών, όχι των μηνών του έτους) */
 function monthsLine(dates) {
-  const ms = [...new Set((dates || []).map(d => +String(d).slice(5, 7) - 1))].filter(m => m >= 0);
-  if (!ms.length) return 'Αναχωρήσεις όλο τον χρόνο';
-  if (ms.length === 1) return 'Αναχώρηση τον ' + MON[ms[0]];
-  if (ms.length === 2) return 'Αναχωρήσεις ' + MON[ms[0]] + ' & ' + MON[ms[1]];
-  return 'Αναχωρήσεις ' + MON[ms[0]] + ' – ' + MON[ms[ms.length - 1]];
+  const ms = []; for (const d of [...(dates || [])].sort()) { const m = +String(d).slice(5, 7) - 1; if (m >= 0 && !ms.includes(m)) ms.push(m); }
+  if (!ms.length) return '';
+  return (ms.length === 1 ? 'Αναχώρηση: ' + MS[ms[0]] : 'Αναχωρήσεις: ' + MS[ms[0]] + ' – ' + MS[ms[ms.length - 1]]);
 }
 function textFrame(text, f, big) {   /* 6/12 Tony: μικρότερο και πιο ψηλά, όπως στα reels των γραφείων — μακριά από τα κουμπιά
      των εφαρμογών (δεξιά like/σχόλια/κοινοποίηση, κάτω λεζάντα, πάνω-πάνω το όνομα λογαριασμού). Ποτέ κομμένο κείμενο. */
@@ -69,10 +69,11 @@ function textFrame(text, f, big) {   /* 6/12 Tony: μικρότερο και π�
   ctx.shadowBlur = 5; L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
   return R.save(c, f);
 }
-function tourLines(t) {
-  const price = R.money(t.price) + (t.kind === 'Αεροπορικώς' ? ' με φόρους' : ' τελική τιμή');
-  const dur = String(t.dur || '').replace(/(\d+)\s*ή\s*(\d+)\s*ήμερη/u, '$1ήμερη ή $2ήμερη').replace(/(\d+)\s+ήμερη/u, '$1ήμερη');
-  return [shortTitle(t.title), [dur, 'εκδρομή από Αθήνα'].filter(Boolean).join(' '), monthsLine(t.dates), price];
+function tourLines(t) {   /* μορφή Manessis: τίτλος · Αναχωρήσεις · Διάρκεια · Τελική τιμή (ποτέ «από») */
+  const raw = String(t.dur || ''), nums = (raw.match(/\d+/g) || []);
+  const dur = /μονοήμερ/iu.test(raw) ? 'Διάρκεια: 1 ημέρα' : nums.length ? 'Διάρκεια: ' + nums.join(', ') + ' ημέρες' : '';
+  const price = (t.kind === 'Αεροπορικώς' ? 'Τελική τιμή με φόρους ' : 'Τελική τιμή ') + R.money(t.price);
+  return [shortTitle(t.title), monthsLine(t.dates), dur, price].filter(Boolean);
 }
 function svcLines(s) {
   const b = s.bullets || [];
@@ -135,7 +136,7 @@ async function clipsOf(urls) {
       if (!bg) { console.log('NOVID', j.key); continue; }
       const out = path.join(R.OUT, j.key);
       const L = j.kind === 'svc' ? svcLines(j.s) : tourLines(j.t), ov = [{ file: baseF, base: 1 }];
-      L.forEach((txt, i) => ov.push({ file: textFrame(txt, path.join(tmp, `t${i}.png`), i === 0), st: i * 3.0 + 0.3, en: i * 3.0 + 3.0 }));
+      const step = 12 / L.length; L.forEach((txt, i) => ov.push({ file: textFrame(txt, path.join(tmp, `t${i}.png`), i === 0), st: i * step + 0.3, en: (i + 1) * step }));
       V.make(bg, ov, out, OUTV);
       done[j.key] = j.kind === 'svc' ? { hash, kind: 'svc', target: j.s.target } : { hash, kind: 'tour', id: j.t.id, d: j.t.dates, p: j.t.price };
       console.log(`OK ${j.key} ${((Date.now() - t0) / 1000).toFixed(1)}s`);
