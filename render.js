@@ -50,7 +50,9 @@ function card(ctx, y, hh) { ctx.fillStyle = 'rgba(8,14,22,.62)'; rr(ctx, SAFE.l,
 function save(c, f) { fs.writeFileSync(f, c.toBuffer('image/png')); return f; }
 let LOGO;
 /* το ΑΚΡΙΒΕΣ λογότυπο (πορτοκαλί LIA'S, τυρκουάζ TRAVEL), χωρίς θολή σκιά — ήπιο «3D» για να ξεχωρίζει */
-async function loadLogo() { LOGO = LOGO || await loadImage(path.join(ROOT, 'logo.png')); return LOGO; }
+/* 6/12/2026 Tony: «το λογότυπο στο τελευταίο κλιπ είναι θολό» → logo-hd.png: το ίδιο ακριβώς λογότυπο (ίδια σχήματα/χρώματα),
+   σε διανυσματική ανακατασκευή 2304px, ώστε να είναι πεντακάθαρο. */
+async function loadLogo() { LOGO = LOGO || await loadImage(path.join(ROOT, fs.existsSync(path.join(ROOT, 'logo-hd.png')) ? 'logo-hd.png' : 'logo.png')); return LOGO; }
 function logo3d(ctx, cx, top, lw, depth = 3) {
   const lh = Math.round(LOGO.height * lw / LOGO.width), x = cx - lw / 2;
   const s = createCanvas(lw, lh), sc = s.getContext('2d');

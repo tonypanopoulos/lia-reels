@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path');
 const R = require('./render');
 const { execFileSync } = require('child_process');
-const FPS = 30, LEN = 3.0, DIR = path.join(R.CACHE, 'outro-v4'), MP4 = path.join(R.CACHE, 'outro-v4.mp4');
+const FPS = 30, LEN = 3.0, DIR = path.join(R.CACHE, 'outro-v5'), MP4 = path.join(R.CACHE, 'outro-v5.mp4');
 const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
 const clamp = (a, b, t) => Math.max(0, Math.min(1, (t - a) / (b - a)));
 async function build() {
@@ -17,7 +17,7 @@ async function build() {
   const px = sx.getImageData(0, 0, LOGO.width, LOGO.height).data;
   const rowEmpty = y => { for (let x = 0; x < LOGO.width; x++) if (px[(y * LOGO.width + x) * 4 + 3] > 20) return false; return true; };
   let split = Math.round(LOGO.height * .6); for (let y = Math.round(LOGO.height * .45); y < LOGO.height * .8; y++) if (rowEmpty(y)) { split = y; break; }
-  const lw = 768, k = lw / LOGO.width, lh = LOGO.height * k, top = 960 - lh / 2, x0 = CX - lw / 2;
+  const lw = 860, k = lw / LOGO.width, lh = LOGO.height * k, top = 960 - lh / 2, x0 = CX - lw / 2;
   const iconH = split * k, gcx = CX, gcy = top + iconH / 2;
   const N = Math.round(LEN * FPS);
   for (let i = 0; i < N; i++) {
@@ -29,7 +29,7 @@ async function build() {
     const p1 = ease(clamp(.35, 1.35, t));
     if (p1 > 0) {
       ctx.save(); if (p1 < .999) { ctx.beginPath(); ctx.moveTo(gcx, gcy); ctx.arc(gcx, gcy, 2000, -Math.PI / 2, -Math.PI / 2 + p1 * Math.PI * 2); ctx.closePath(); ctx.clip(); }
-      ctx.drawImage(LOGO, 0, 0, LOGO.width, split, x0, top, lw, iconH); ctx.restore();
+      ctx.imageSmoothingQuality = 'high'; ctx.drawImage(LOGO, 0, 0, LOGO.width, split, x0, top, lw, iconH); ctx.restore();
     }
     /* 2) LIA'S TRAVEL αποκαλύπτεται από αριστερά προς δεξιά με ελαφριά άνοδο */
     const p2 = ease(clamp(1.2, 1.95, t));

@@ -54,17 +54,19 @@ function monthsLine(dates) {
   if (ms.length === 2) return 'Αναχωρήσεις ' + MON[ms[0]] + ' & ' + MON[ms[1]];
   return 'Αναχωρήσεις ' + MON[ms[0]] + ' – ' + MON[ms[ms.length - 1]];
 }
-function textFrame(text, f, big) {   /* text: γραμμή ή πίνακας γραμμών — ποτέ κομμένο κείμενο (μικραίνει αντί να κόβεται) */
+function textFrame(text, f, big) {   /* 6/12 Tony: μικρότερο και πιο ψηλά, όπως στα reels των γραφείων — μακριά από τα κουμπιά
+     των εφαρμογών (δεξιά like/σχόλια/κοινοποίηση, κάτω λεζάντα, πάνω-πάνω το όνομα λογαριασμού). Ποτέ κομμένο κείμενο. */
   const c = R.createCanvas(R.W, R.H), ctx = c.getContext('2d');
   const parts = Array.isArray(text) ? text.filter(Boolean) : [text];
-  let s = big ? 92 : 76, L;
-  for (; s >= 40; s -= 2) { ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, R.MAXW - 40)); if (L.length <= Math.max(2, parts.length)) break; }
-  if (L.length > 3) { s = 40; ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, R.MAXW - 40)); }
+  const MW = 760;   /* x 160–920: εκτός της δεξιάς στήλης με τα εικονίδια */
+  let s = big ? 62 : 52, L;
+  for (; s >= 34; s -= 2) { ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, MW)); if (L.length <= Math.max(2, parts.length)) break; }
+  if (L.length > 3) { s = 34; ctx.font = `${s}px LB`; L = parts.flatMap(p => R.wrap(ctx, p, MW)); }
   ctx.font = `${s}px LB`; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-  const lh = s * 1.18, y0 = 560 - (L.length - 1) * lh / 2;   /* 6/12 Tony: τίτλος πάνω στο κέντρο */
-  ctx.shadowColor = 'rgba(0,0,0,.75)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 3;
+  const lh = s * 1.2, y0 = 400;   /* πρώτη γραμμή στο y≈400, κάτω από τη ζώνη του ονόματος λογαριασμού (≈0–290) */
+  ctx.shadowColor = 'rgba(0,0,0,.75)'; ctx.shadowBlur = 22; ctx.shadowOffsetY = 3;
   L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
-  ctx.shadowBlur = 6; L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
+  ctx.shadowBlur = 5; L.forEach((l, i) => ctx.fillText(l, R.CX, y0 + i * lh));
   return R.save(c, f);
 }
 function tourLines(t) {
@@ -78,8 +80,8 @@ function svcLines(s) {
 }
 async function baseGrad(f) {   /* μόνο απαλή σκίαση πίσω από το κείμενο (πάνω) για να διαβάζεται το κείμενο — χωρίς λογότυπο */
   const c = R.createCanvas(R.W, R.H), ctx = c.getContext('2d');
-  const g = ctx.createLinearGradient(0, 250, 0, 900); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,.28)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = g; ctx.fillRect(0, 250, R.W, 650); return R.save(c, f);
+  const g = ctx.createLinearGradient(0, 200, 0, 700); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.45, 'rgba(0,0,0,.25)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 200, R.W, 500); return R.save(c, f);
 }
 /* 6/12/2026 Tony: «όχι κουνημένο βίντεο, μόνο από επαγγελματική κάμερα ή drone» → κάθε πλάνο μετριέται (tools/shake.py)
    και απορρίπτεται αν τρέμει (χειροκίνητο κινητό) ή αν είναι κάτω από 1080×1920 (θολό). */
