@@ -48,9 +48,6 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
           npm i --no-save --silent @napi-rs/canvas
           curl -fsSL -A "Mozilla/5.0" -o logo.png "https://liastravel.com/wp-content/uploads/2026/02/lias-1-768x408.png"
-          mkdir -p music; i=1
-          for u in $(cat music.txt); do curl -fsSL -A "Mozilla/5.0" -e "https://pixabay.com/" -o "music/m$i.mp3" "$u" && i=$((i+1)); done
-          ls -la music
       - name: Reels
         run: node reels.js --shard=${{ matrix.shard }}/20
       - uses: actions/upload-artifact@v4

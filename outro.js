@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path');
 const R = require('./render');
 const { execFileSync } = require('child_process');
-const FPS = 30, LEN = 3.0, DIR = path.join(R.CACHE, 'outro-v3'), MP4 = path.join(R.CACHE, 'outro-v3.mp4');
+const FPS = 30, LEN = 3.0, DIR = path.join(R.CACHE, 'outro-v4'), MP4 = path.join(R.CACHE, 'outro-v4.mp4');
 const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
 const clamp = (a, b, t) => Math.max(0, Math.min(1, (t - a) / (b - a)));
 async function build() {
@@ -17,7 +17,7 @@ async function build() {
   const px = sx.getImageData(0, 0, LOGO.width, LOGO.height).data;
   const rowEmpty = y => { for (let x = 0; x < LOGO.width; x++) if (px[(y * LOGO.width + x) * 4 + 3] > 20) return false; return true; };
   let split = Math.round(LOGO.height * .6); for (let y = Math.round(LOGO.height * .45); y < LOGO.height * .8; y++) if (rowEmpty(y)) { split = y; break; }
-  const lw = 780, k = lw / LOGO.width, lh = LOGO.height * k, top = 900 - lh / 2, x0 = CX - lw / 2;
+  const lw = 768, k = lw / LOGO.width, lh = LOGO.height * k, top = 960 - lh / 2, x0 = CX - lw / 2;
   const iconH = split * k, gcx = CX, gcy = top + iconH / 2;
   const N = Math.round(LEN * FPS);
   for (let i = 0; i < N; i++) {
@@ -38,9 +38,6 @@ async function build() {
       ctx.save(); ctx.beginPath(); ctx.rect(x0 - 10, top + iconH - 10, (lw + 20) * p2, lh); ctx.clip(); ctx.globalAlpha = Math.min(1, p2 * 1.5);
       ctx.drawImage(LOGO, 0, split, LOGO.width, LOGO.height - split, x0, top + iconH + dy, lw, lh - iconH); ctx.restore();
     }
-    /* 3) διακριτικά το site από κάτω */
-    const p3 = ease(clamp(1.9, 2.35, t));
-    if (p3 > 0) { ctx.globalAlpha = p3; ctx.fillStyle = '#ffffff'; ctx.textAlign = 'center'; ctx.font = '40px LS'; ctx.fillText('liastravel.com', CX, top + lh + 120); ctx.globalAlpha = 1; }
     R.save(c, path.join(DIR, String(i).padStart(3, '0') + '.png'));
   }
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', path.join(DIR, '%03d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', MP4]);
