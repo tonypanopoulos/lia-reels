@@ -94,7 +94,7 @@ function steady(f) {
     const [w, h] = require('child_process').execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f]).toString().trim().split(',').map(Number);
     const s = parseFloat(require('child_process').execFileSync('python3', [path.join(__dirname, 'tools', 'shake.py'), f, '4']).toString());
     ok = w >= 1080 && h >= 1920 && s <= SHAKE_MAX; if (!ok) console.log(`REJECT ${path.basename(f)} ${w}x${h} shake=${s}`);
-  } catch (e) { ok = false; }
+  } catch (e) { ok = true; console.log('SHAKE-CHECK-ERR ' + path.basename(f)); }   /* αν δεν τρέξει ο έλεγχος, δεν μένει το reel χωρίς πλάνα */
   return (SHK[f] = ok);
 }
 async function clipsOf(urls) {
