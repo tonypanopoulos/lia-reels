@@ -1,72 +1,53 @@
 <?php
 /**
- * Plugin Name: Lia — Reels v9: σωστός τόπος ανά εκδρομή
- * Description: 7/12/2026 Tony: «μόνο πλάνα του τόπου», «αναλόγως η εποχή». Διορθώνει τα reels όπου ο γενικός κανόνας
- *              έπιανε λάθος τόπο (Κοπαόνικ → φθινοπωρινό Βελιγράδι) ή κανένα πλάνο (Κάιρο, Κίνα → παλιά γενικά πλάνα,
- *              ίδιο πρώτο πλάνο σε όλες τις εκδρομές Κίνας). Ψάχνει με τον συγκεκριμένο τόπο που αναφέρει πρώτος ο τίτλος
- *              και αλλάζει τη σειρά ανά εκδρομή, ώστε να μην ξεκινούν όλα με το ίδιο πλάνο. Αν δεν βρει ≥3 πλάνα, αφήνει ό,τι υπήρχε.
- *              Χρησιμοποιεί τις συναρτήσεις του lia-reels-feed-v9.php (ίδια φίλτρα: χωρίς ανθρώπους/φαγητά, κάθετα, ≥1080×1920).
+ * Plugin Name: Lia — Reels v9: ελεγμένα πλάνα τόπου
+ * Description: 7/12/2026 Tony: «μόνο πλάνα του τόπου», «αναλόγως η εποχή», «όχι κουνημένο». Η αυτόματη αναζήτηση Pexels
+ *              έδινε λάθος πλάνα σε μερικούς προορισμούς (Κοπαόνικ → φθινοπωρινό Βελιγράδι, Κίνα → drones/ίδιο πρώτο πλάνο).
+ *              Εδώ μπαίνουν ΜΟΝΟ πλάνα που ελέγχθηκαν οπτικά ένα-ένα, με διαφορετικό πρώτο πλάνο ανά εκδρομή.
+ *              Για να προστεθεί προορισμός: λέξη του τίτλου → λίστα ελεγμένων πλάνων (≥4).
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-function lia_r9p_places() {
+function lia_r9p_pools() {
+	$v = 'https://videos.pexels.com/video-files/';
+	$china = array(   /* Σαγκάη (Pearl Tower, ουρανοξύστες, Bund), Σουτσόου παλιά πόλη, Πεκίνο Πύργος Τυμπάνου — ελεγμένα 7/12/2026 */
+		$v . '15911231/15911231-uhd_2160_3840_30fps.mp4', $v . '16032126/16032126-uhd_2160_3840_30fps.mp4',
+		$v . '35473020/15028255_2160_3840_30fps.mp4', $v . '36546365/15496673_2160_3840_30fps.mp4',
+		$v . '34818831/14762035_2160_3840_60fps.mp4', $v . '16032122/16032122-uhd_2160_3840_30fps.mp4',
+		$v . '16265146/16265146-uhd_2160_3840_30fps.mp4',
+	);
 	return array(
-		'Κοπαόνικ' => 'Kopaonik ski resort', 'Ζανγκτζιατζιέ' => 'Zhangjiajie', 'Άβαταρ' => 'Zhangjiajie',
-		'Τσονγκτσίνγκ' => 'Chongqing', 'Θιβέτ' => 'Tibet Lhasa', 'Γιουνάν' => 'Yunnan', 'Σιτσουάν' => 'Sichuan mountains',
-		'Γκουιλίν' => 'Guilin', 'Σουτσόου' => 'Suzhou', 'Υδάτινες' => 'Suzhou canal', 'Σαγκάη' => 'Shanghai', 'Σανγκάη' => 'Shanghai',
-		'Σιάν' => 'Xian', 'Ξιάν' => 'Xian', 'Πεκίνο' => 'Beijing Forbidden City', 'Δρόμο του Μεταξιού' => 'Great Wall China',
-		'Πυραμίδ' => 'Giza pyramids', 'Κάιρο' => 'Giza pyramids', 'Αμπού Σιμπέλ' => 'Abu Simbel', 'Νείλο' => 'Nile river',
-		'Τζιμπουτί' => 'Djibouti Lake Assal',
+		/* χιονισμένο χιονοδρομικό βουνό με πίστες/έλατα — Χριστούγεννα/χειμώνας */
+		'Κοπαόνικ' => array( 'Kopaonik ski', array(
+			$v . '34982258/14819488_2160_3840_60fps.mp4', $v . '35612513/15091917_2160_3840_60fps.mp4',
+			$v . '35890293/15222595_2160_3840_60fps.mp4', $v . '15270182/15270182-uhd_2160_2700_60fps.mp4',
+		) ),
+		'Κίνα' => array( 'China', $china ), 'Κίνας' => array( 'China', $china ), 'Πεκίνο' => array( 'China', $china ),
+		'Σαγκάη' => array( 'China', $china ), 'Σανγκάη' => array( 'China', $china ),
 	);
 }
 
-/* ο τόπος που αναφέρεται ΠΡΩΤΟΣ στον τίτλο */
-function lia_r9p_query( $title ) {
-	$best = ''; $pos = PHP_INT_MAX;
-	foreach ( lia_r9p_places() as $gr => $en ) {
-		$p = mb_stripos( $title, $gr );
-		if ( false !== $p && $p < $pos ) { $pos = $p; $best = $en; }
+function lia_r9p_apply( $t ) {
+	/* μόνο όπου ο κύριος προορισμός είναι αυτός (όχι «Ταϊλάνδη, Σανγκάη», «Θιβέτ», «Μπαλί… Σαγκάη») */
+	if ( ! in_array( (string) ( $t['q9'] ?? '' ), array( 'China', 'Beijing', 'Belgrade' ), true ) ) { return null; }
+	foreach ( lia_r9p_pools() as $gr => $p ) {
+		if ( ! preg_match( '/(?<![\p{L}])' . preg_quote( $gr, '/' ) . '/iu', (string) $t['title'] ) ) { continue; }
+		$c = $p[1]; $k = (int) $t['id'] % count( $c );   /* διαφορετικό πρώτο πλάνο ανά εκδρομή */
+		return array( $p[0], array_merge( array_slice( $c, $k ), array_slice( $c, 0, $k ) ) );
 	}
-	return $best;
-}
-
-function lia_r9p_clips( $t, &$budget ) {
-	$q = lia_r9p_query( (string) $t['title'] );
-	if ( '' === $q || ! function_exists( 'lia_r9_pv' ) || ! function_exists( 'lia_r9_queries' ) ) { return null; }
-	$season = (string) ( $t['season'] ?? '' ); $seasonal = '' !== $season;
-	$SW = array( 'christmas' => 'christmas|xmas|festive|holiday|lights|snow|winter', 'winter' => 'snow|winter|frozen|ice', 'spring' => 'spring|blossom|bloom|flowers|tulip|cherry', 'summer' => 'summer|beach|sunny', 'autumn' => 'autumn|fall|foliage' );
-	$rx = ( $seasonal && isset( $SW[ $season ] ) ) ? '/\b(' . $SW[ $season ] . ')/' : '';
-	$qw = preg_split( '/\s+/', strtolower( $q ) ); usort( $qw, function ( $a, $b ) { return strlen( $b ) - strlen( $a ); } );
-	$place = '/\b' . preg_quote( substr( $qw[0], 0, max( 4, strlen( $qw[0] ) - 1 ) ), '/' ) . '/';
-	$sc = array();
-	foreach ( lia_r9_queries( $q, $season, $seasonal ) as $qq ) {
-		foreach ( array_slice( lia_r9_pv( $qq, $budget ), 0, 8 ) as $x ) {
-			if ( ! is_array( $x ) || isset( $sc[ $x[0] ] ) ) { continue; }
-			$sc[ $x[0] ] = ( preg_match( $place, $x[1] ) ? 20 : 0 ) + ( $rx && preg_match( $rx, $x[1] ) ? 10 : 0 ) + ( $x[2] ? 3 : 0 ) - count( $sc ) * 0.01;
-		}
-		if ( count( $sc ) >= 24 ) { break; }
-	}
-	$own = array_filter( $sc, function ( $v ) { return $v >= 19; } );
-	if ( count( $own ) < 3 ) { return null; }   /* μόνο πλάνα που ονομάζουν τον τόπο — αλλιώς δεν αλλάζουμε τίποτα */
-	arsort( $own ); $clips = array_slice( array_keys( $own ), 0, 10 );
-	/* διαφορετικό πρώτο πλάνο ανά εκδρομή (ίδιος τόπος, ίδια ποιότητα) */
-	$k = (int) $t['id'] % min( 4, count( $clips ) );
-	$clips = array_merge( array_slice( $clips, $k ), array_slice( $clips, 0, $k ) );
-	return array( $q, $clips );
+	return null;
 }
 
 function lia_r9p_feed( $only ) {
 	if ( ! function_exists( 'lia_r9_feed' ) ) { return array( 'tours' => array(), 'svc' => array() ); }
-	if ( ! $only ) { $c = get_transient( 'lia_r9p_feed' ); if ( false !== $c ) { return $c; } }
-	$f = lia_r9_feed( $only ); $budget = 30; @set_time_limit( 150 );
+	$f = lia_r9_feed( $only );
 	foreach ( $f['tours'] as &$t ) {
-		$r = lia_r9p_clips( $t, $budget );
+		$r = lia_r9p_apply( $t );
 		if ( ! $r ) { continue; }
 		$t['q9'] = $r[0]; $t['clips9'] = $r[1];
-		$t['hash'] = md5( $t['hash'] . wp_json_encode( array_slice( $r[1], 0, 6 ) ) . 'p1' );
+		$t['hash'] = md5( $t['hash'] . wp_json_encode( array_slice( $r[1], 0, 6 ) ) . 'p2' );
 	}
 	unset( $t );
-	if ( ! $only ) { set_transient( 'lia_r9p_feed', $f, $budget > 0 ? 6 * HOUR_IN_SECONDS : 10 * MINUTE_IN_SECONDS ); }
 	return $f;
 }
 
