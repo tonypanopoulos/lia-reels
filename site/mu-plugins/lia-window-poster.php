@@ -358,6 +358,10 @@ function lia_wpo_wrap_dates( $font, $px, $text, $maxw ) {
 }
 
 function lia_wpo_data( $id ) {
+	static $memo = array(); $id = (int) $id; if ( isset( $memo[ $id ] ) ) { return $memo[ $id ]; }   /* 7/12/2026: ίδια εκδρομή ζητείται πολλές φορές στη σελίδα */
+	return $memo[ $id ] = lia_wpo_data_raw( $id );
+}
+function lia_wpo_data_raw( $id ) {
 	$dep  = function_exists( 'lia_cd_departure' ) ? lia_cd_departure( $id ) : array();
 	$ts   = isset( $dep['ts'] ) ? (int) $dep['ts'] : 0;
 	$all  = ( isset( $dep['all'] ) && is_array( $dep['all'] ) ) ? $dep['all'] : array();
@@ -1374,7 +1378,7 @@ add_action( 'template_redirect', function () {
 
 	/* 6/12/2026 Tony: «στην αναχώρηση από Κιάτο θέλω μόνο ελληνικά» → οι αγγλικές εκδρομές δεν εμφανίζονται στη σελίδα αφισών (ο αγγλικός κατάλογος μένει) */
 	/* 7/12/2026 Tony: «αν έχουν κλείσει όλες οι ημερομηνίες να μην υπάρχει καν» — μόνο επιλέξιμες (ελληνικές, με ανοιχτή μελλοντική ημερομηνία) */
-	$tours = array_values( array_filter( lia_wpo_tours(), function ( $p ) { return lia_wpo_is_eligible( $p->ID ); } ) );
+	$tours = array_values( array_filter( lia_wpo_tours(), function ( $p ) { if ( lia_wpo_is_en( $p->ID ) || lia_wpo_is_full( $p->ID ) ) { return false; } $ff = lia_wpo_files( $p->ID ); return file_exists( $ff['jpg'] ); } ) );   /* ελαφρύ: ο πλήρης έλεγχος γίνεται ωριαία (lia_wpo_catchup σβήνει/φτιάχνει τις αφίσες) */
 
 	/* 15/09: φίλτρο ζώνης/περιόδου (κουμπιά στη σελίδα) + κατέβασμα PDF μόνο γι' αυτές. */
 	$zone_id   = isset( $_GET['zone'] )   ? (int) $_GET['zone']   : 0;
