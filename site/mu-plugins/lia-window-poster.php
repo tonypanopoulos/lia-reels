@@ -365,6 +365,17 @@ function lia_wpo_data( $id ) {
 	/* 23/11/2026: η αφίσα γράφει μόνο ΑΝΟΙΧΤΕΣ αναχωρήσεις (Πράγα #21810 έγραφε 6 κλειστές) */
 	if ( $all && function_exists( 'lia_ts_closed_dates' ) ) { $cl = lia_ts_closed_dates( $id ); if ( $cl ) { $op = array_values( array_filter( $all, function ( $t ) use ( $cl ) { return ! isset( $cl[ gmdate( 'Y-m-d', (int) $t + 7200 ) ] ) && ! isset( $cl[ date( 'Y-m-d', (int) $t ) ] ); } ) ); if ( $op ) { $all = $op; $ts = (int) $op[0]; } } }
 
+	/* 7/12/2026 Tony: «αν είναι πολλές ημερομηνίες και τελικά έχει 1, να είναι μόνο αυτή» — μόνο ημερομηνίες με διαθεσιμότητα */
+	if ( $all ) {
+		global $wpdb;
+		$av = $wpdb->get_col( $wpdb->prepare( "SELECT DISTINCT check_in FROM {$wpdb->prefix}st_tour_availability WHERE post_id = %d AND check_in >= %d AND status = 'available'", (int) $id, strtotime( 'today midnight' ) ) );
+		if ( $av ) {
+			$ok = array(); foreach ( $av as $c ) { $ok[ gmdate( 'Y-m-d', (int) $c ) ] = 1; $ok[ gmdate( 'Y-m-d', (int) $c + 7200 ) ] = 1; }
+			$op = array_values( array_filter( $all, function ( $t ) use ( $ok ) { return isset( $ok[ gmdate( 'Y-m-d', (int) $t + 7200 ) ] ) || isset( $ok[ date( 'Y-m-d', (int) $t ) ] ); } ) );
+			if ( $op ) { $all = $op; $ts = (int) $op[0]; }
+		}
+	}
+
 	$date = '';
 	if ( $ts ) {
 		/* 16/11/2026 Tony: «δεν θέλω να λέει +1, +2, +3 — να εμφανίζονται οι ημερομηνίες». */
@@ -1253,6 +1264,49 @@ add_action( 'init', function () {
 	}
 } );
 add_action( 'lia_wpo_daily_event', function () { lia_wpo_build_all( false ); lia_wpo_build_sheet(); } );
+/* 7/12/2026: αφίσες που έλειπαν (72) — το μαζικό χτίσιμο κοβόταν από τον server πριν τελειώσει.
+   Συμπλήρωση σε δόσεις ~45″: όσες επιλέξιμες δεν έχουν αρχείο χτίζονται, συνεχίζει μόνη της ανά 90″ μέχρι να τελειώσουν. */
+function lia_wpo_catchup() {
+	if ( get_transient( 'lia_wpo_cu_lock' ) ) { return 'locked'; }
+	set_transient( 'lia_wpo_cu_lock', 1, 100 );
+	@set_time_limit( 90 ); ignore_user_abort( true );
+	$t0 = time(); $n = 0; $left = 0; $gone = false; $fails = (array) get_option( 'lia_wpo_cu_fails', array() );
+	/* σε δόσεις: συνεχίζει από εκεί που σταμάτησε η προηγούμενη (δρομέας), ώστε να ελέγχονται ΟΛΕΣ */
+	$all = array_values( lia_wpo_tours() ); $cur = (int) get_option( 'lia_wpo_cu_cur', 0 ); if ( $cur >= count( $all ) ) { $cur = 0; }
+	$all = array_slice( $all, $cur );
+	foreach ( $all as $p ) {
+		if ( time() - $t0 > 50 ) { $left++; break; }
+		$cur++;
+		$id = (int) $p->ID; $f = lia_wpo_files( $id );
+		/* 7/12/2026: έκλεισαν όλες οι ημερομηνίες / συμπληρώθηκε → η αφίσα σβήνεται (δεν υπάρχει καν στο αρχείο) */
+		if ( ! lia_wpo_is_eligible( $id ) ) {
+			foreach ( array( 'jpg', 'pdf', 'jpg_4x5', 'jpg_9x16' ) as $k ) { if ( ! empty( $f[ $k ] ) && file_exists( $f[ $k ] ) ) { @unlink( $f[ $k ] ); $gone = true; } }
+			delete_post_meta( $id, '_lia_wpo_sig' ); continue;
+		}
+		/* 7/12/2026: άλλαξε η διαθεσιμότητα (ημερομηνίες/τιμή) → ξαναφτιάχνεται μόνη της */
+		$dd = lia_wpo_data( $id ); $sig = md5( $dd['date'] . '|' . $dd['price'] . '|' . $dd['note'] );
+		$has = file_exists( $f['jpg'] ) && file_exists( $f['pdf'] ); $old = get_post_meta( $id, '_lia_wpo_sig', true );
+		if ( $has && '' === $old ) { update_post_meta( $id, '_lia_wpo_sig', $sig ); continue; }
+		if ( $has && $old === $sig ) { continue; }
+		if ( ( $fails[ $id ] ?? 0 ) >= 3 ) { continue; }
+		$r = lia_wpo_build( $id );
+		if ( is_wp_error( $r ) ) { $fails[ $id ] = ( $fails[ $id ] ?? 0 ) + 1; } else { unset( $fails[ $id ] ); $n++; update_post_meta( $id, '_lia_wpo_sig', $sig ); }
+	}
+	update_option( 'lia_wpo_cu_cur', $left ? $cur : 0, false );
+	update_option( 'lia_wpo_cu_fails', $fails, false );
+	update_option( 'lia_wpo_cu_last', array( 'at' => wp_date( 'd/m/Y H:i' ), 'built' => $n, 'left' => $left, 'failed' => count( $fails ) ), false );
+	delete_transient( 'lia_wpo_cu_lock' );
+	if ( $n || $gone ) { update_option( 'lia_wpo_cu_dirty', 1, false ); }
+	if ( $left ) { wp_schedule_single_event( time() + 90, 'lia_wpo_cu_event' ); }
+	elseif ( get_option( 'lia_wpo_cu_dirty' ) ) { delete_option( 'lia_wpo_cu_dirty' ); wp_schedule_single_event( time() + 30, 'lia_wpo_sheet_event' ); do_action( 'litespeed_purge_all' ); }
+	return compact( 'n', 'left' );
+}
+add_action( 'lia_wpo_cu_event', 'lia_wpo_catchup' );
+add_action( 'lia_wpo_cu_hourly', 'lia_wpo_catchup' );
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'lia_wpo_cu_hourly' ) ) { wp_schedule_event( time() + 60, 'hourly', 'lia_wpo_cu_hourly' ); }
+	if ( get_option( 'lia_wpo_cu_v' ) !== '20261207b' ) { update_option( 'lia_wpo_cu_v', '20261207b', false ); wp_schedule_single_event( time() + 20, 'lia_wpo_cu_event' ); }
+} );
 /* 7/12/2026: το «Όλες οι αφίσες σε PDF» ενημερώνεται μόνο του (καθημερινά) + μία άμεση ανανέωση χωρίς Θεσσαλονίκη */
 add_action( 'lia_wpo_sheet_event', function () { lia_wpo_build_sheet(); } );
 add_action( 'init', function () {
@@ -1319,7 +1373,8 @@ add_action( 'template_redirect', function () {
 	if ( ! hash_equals( lia_wpo_token(), (string) $_GET['lia_afises'] ) ) { return; }
 
 	/* 6/12/2026 Tony: «στην αναχώρηση από Κιάτο θέλω μόνο ελληνικά» → οι αγγλικές εκδρομές δεν εμφανίζονται στη σελίδα αφισών (ο αγγλικός κατάλογος μένει) */
-	$tours = array_values( array_filter( lia_wpo_tours(), function ( $p ) { return ! lia_wpo_is_en( $p->ID ); } ) );
+	/* 7/12/2026 Tony: «αν έχουν κλείσει όλες οι ημερομηνίες να μην υπάρχει καν» — μόνο επιλέξιμες (ελληνικές, με ανοιχτή μελλοντική ημερομηνία) */
+	$tours = array_values( array_filter( lia_wpo_tours(), function ( $p ) { return lia_wpo_is_eligible( $p->ID ); } ) );
 
 	/* 15/09: φίλτρο ζώνης/περιόδου (κουμπιά στη σελίδα) + κατέβασμα PDF μόνο γι' αυτές. */
 	$zone_id   = isset( $_GET['zone'] )   ? (int) $_GET['zone']   : 0;
@@ -1591,7 +1646,8 @@ add_action( 'template_redirect', function () {
 				}
 				echo '</div>';
 			} else {
-				echo '<div class="none">Δεν έχει φτιαχτεί ακόμη</div>';
+				/* 7/12/2026: σαφές μήνυμα — συμπληρωμένη δεν παίρνει αφίσα (κανόνας 19/11), οι υπόλοιπες βγαίνουν αυτόματα σε λίγα λεπτά */
+				echo '<div class="none">' . ( $d['wait'] ? 'Συμπληρώθηκε — δεν φτιάχνεται αφίσα/reel' : 'Ετοιμάζεται — βγαίνει αυτόματα σε λίγα λεπτά' ) . '</div>';
 			}
 			echo '</div></div>';
 		}
