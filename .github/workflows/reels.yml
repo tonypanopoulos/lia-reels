@@ -5,6 +5,8 @@ name: reels
 on:
   schedule:
     - cron: '10 5 * * *'
+    # 7/12/2026: το GitHub μερικές φορές παραλείπει το πρωινό run — δεύτερο «δίχτυ» 08:37 Ελλάδας (φτιάχνει μόνο ό,τι άλλαξε)
+    - cron: '37 6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
