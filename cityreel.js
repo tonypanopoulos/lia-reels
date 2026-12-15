@@ -48,7 +48,7 @@ async function one(t, spec, outro) {
   for (const u of spec.clips) { const f = await R.dl(u); if (f && !bg.includes(f) && steady(f)) bg.push(f); }
   if (bg.length < 6) throw new Error('λίγα πλάνα: ' + bg.length);
   const N = Math.min(8, bg.length), MAIN = N * SEG, TOT = MAIN + 3.0 - XF;
-  const L = lines(t, spec.route), step = MAIN / L.length;
+  const L = spec.lines || lines(t, spec.route), step = MAIN / L.length;
   const a = ['-v', 'error', '-y'], fil = [];
   bg.slice(0, N).forEach((f, i) => {
     const ss = Math.max(0, Math.min(0.8, dur(f) - SEG - 0.1));
