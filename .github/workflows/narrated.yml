@@ -1,11 +1,11 @@
-# Reels με εκφώνηση (στυλ Palmos Travel, 15/12/2026). Φτιάχνει ένα reel για κάθε σενάριο στο scripts/ και το ανεβάζει στο release «narrated».
+# Reels 20″ ανά εκδρομή (στυλ Palmos, χωρίς ήχο — 15/12/2026). Ένα reel για κάθε scripts/<id>.json, ανεβαίνει στο release «narrated».
 # Δεν δημοσιεύεται πουθενά αλλού — πρώτα το βλέπει ο Tony.
 name: narrated
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/**', 'narrated.js', 'tools/tts.py', '.github/workflows/narrated.yml']
+    paths: ['scripts/**', 'cityreel.js', '.github/workflows/narrated.yml']
 permissions:
   contents: write
 concurrency:
@@ -23,11 +23,11 @@ jobs:
           pip3 install --quiet --break-system-packages edge-tts gTTS numpy
       - name: Δεδομένα από το liastravel.com
         run: curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed-v9?t=$(date +%s)" -o feed.json
-      - name: Reels με εκφώνηση
-        run: node narrated.js $(ls scripts/*.txt | xargs -n1 basename | sed 's/\.txt$//')
+      - name: Reels 20″
+        run: node cityreel.js $(ls scripts/*.json | xargs -n1 basename | sed 's/\.json$//')
       - name: Δημοσίευση στο release «narrated»
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view narrated -R ${{ github.repository }} > /dev/null 2>&1 || gh release create narrated -R ${{ github.repository }} --title "Reels με εκφώνηση" --notes "Δείγματα στυλ Palmos" --prerelease
-          gh release upload narrated out/*-narrated.mp4 --clobber -R ${{ github.repository }}
+          gh release upload narrated out/*-city.mp4 --clobber -R ${{ github.repository }}
