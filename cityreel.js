@@ -19,7 +19,8 @@ function steady(f) {
 }
 function lines(t, route) {
   const title = String(t.title).split(/\s*[–—]\s*|\s*-\s+|\s*\(|\s*:\s*|,\s+|\s+\|\s+/)[0].trim();
-  const ms = []; for (const d of [...(t.dates || [])].sort()) { const m = +String(d).slice(5, 7) - 1; if (m >= 0 && !ms.includes(m)) ms.push(m); }
+  const ds = [...(t.dates || [])].sort(), d0 = ds.length ? Date.parse(ds[0]) : 0;
+  const ms = []; for (const d of ds.filter(x => Date.parse(x) - d0 <= 120 * 864e5)) {   /* μόνο το κοντινό τετράμηνο — όχι «Δεκ – Νοε» */ const m = +String(d).slice(5, 7) - 1; if (m >= 0 && !ms.includes(m)) ms.push(m); }
   const dep = ms.length ? (ms.length === 1 ? 'Αναχώρηση: ' + MS[ms[0]] : 'Αναχωρήσεις: ' + MS[ms[0]] + ' – ' + MS[ms[ms.length - 1]]) : '';
   const raw = String(t.dur || ''), nums = raw.match(/\d+/g) || [];
   const du = /μονοήμερ/iu.test(raw) ? 'Διάρκεια: 1 ημέρα' : nums.length ? 'Διάρκεια: ' + nums.join(' ή ') + ' ημέρες' : '';
