@@ -97,7 +97,7 @@ async function one(t, scriptFile, outroMp4) {
   const bg = [];
   for (const u of urls) { if (bg.length >= 10) break; const f = await R.dl(u); if (f && !bg.includes(f) && steady(f)) bg.push(f); }
   if (bg.length < 5) throw new Error('λίγα πλάνα: ' + bg.length);
-  const N = Math.min(bg.length, Math.max(6, Math.round(D / 3.8))), SEG = D / N;
+  const N = Math.min(bg.length, Math.max(6, Math.round(D / 2.6))), SEG = D / N;
   const a = ['-v', 'error', '-y'], fil = [];
   bg.slice(0, N).forEach((f, i) => {
     const L = dur(f), ss = Math.max(0, Math.min(0.6, L - SEG - 0.1));
