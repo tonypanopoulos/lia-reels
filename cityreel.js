@@ -43,7 +43,7 @@ function shade(f) {
   ctx.fillStyle = g; ctx.fillRect(0, 200, R.W, 500); return R.save(c, f);
 }
 
-async function one(t, spec, outro) {
+async function one(t, spec, outro, outPath) {
   const tmp = path.join(R.CACHE, 'city-' + t.id); fs.mkdirSync(tmp, { recursive: true });
   const bg = [];
   for (const u of spec.clips) { const f = await R.dl(u); if (f && !bg.includes(f) && steady(f)) bg.push(f); }
@@ -70,19 +70,22 @@ async function one(t, spec, outro) {
   fil.push(`[${last}]trim=0:${MAIN},setpts=PTS-STARTPTS,fps=${FPS},settb=1/${FPS},format=yuv420p[m]`);
   fil.push(`[${k}:v]fps=${FPS},scale=1080:1920,setsar=1,format=yuv420p,settb=1/${FPS}[ou]`);
   fil.push(`[m][ou]xfade=transition=fade:duration=${XF}:offset=${MAIN - XF}[v]`);
-  const out = path.join(R.OUT, `${t.id}-city.mp4`);
+  const out = outPath || path.join(R.OUT, `${t.id}-city.mp4`);
   a.push('-filter_complex', fil.join(';'), '-map', '[v]', '-an', '-r', String(FPS),
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-maxrate', '14M', '-bufsize', '28M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-t', TOT.toFixed(3), out);
   sh('ffmpeg', a);
   console.log(`OK ${path.basename(out)} ${TOT.toFixed(1)}″ πλάνα ${N}`);
 }
 
-(async () => {
+module.exports = { one };
+if (require.main === module) (async () => {
   const feed = JSON.parse(fs.readFileSync('feed.json', 'utf8'));
   await R.loadLogo(); const outro = await require('./outro')();
   for (const id of process.argv.slice(2)) {
     const t = feed.tours.find(x => String(x.id) === String(id)), sf = path.join(__dirname, 'scripts', id + '.json');
-    if (!t || !fs.existsSync(sf)) { console.log('ΛΕΙΠΕΙ', id); continue; }
-    try { await one(t, JSON.parse(fs.readFileSync(sf, 'utf8')), outro); } catch (e) { console.log('ERR', id, String(e.message || e).slice(0, 400)); process.exitCode = 1; }
+    const PLAN = fs.existsSync('cityplan.json') ? JSON.parse(fs.readFileSync('cityplan.json', 'utf8')) : {};
+    const spec = PLAN[id] || (fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : null);
+    if (!t || !spec) { console.log('ΛΕΙΠΕΙ', id); continue; }
+    try { await one(t, spec, outro); } catch (e) { console.log('ERR', id, String(e.message || e).slice(0, 400)); process.exitCode = 1; }
   }
 })();

@@ -1,0 +1,56 @@
+# 16/12/2026: reels 20″ (πλάνα ανά τόπο) για ΕΛΕΓΧΟ — λίγα-λίγα, ξεχωριστά από το site.
+# Κάθε run φτιάχνει τις επόμενες N εκδρομές Αθήνας (πρώτα όσες φεύγουν νωρίτερα) και τις ανεβάζει στο release «city»
+# μαζί με ένα φύλλο ελέγχου (καρέ από κάθε reel). Το site ΔΕΝ τα χρησιμοποιεί μέχρι να εγκριθούν.
+name: city
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: 'Πόσες εκδρομές'
+        default: '30'
+permissions:
+  contents: write
+concurrency:
+  group: city
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Εργαλεία
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          npm i --no-save --silent @napi-rs/canvas
+          python3 -c 'import numpy' 2>/dev/null || pip3 install --quiet --break-system-packages numpy
+      - name: Δεδομένα
+        run: |
+          curl -fsSL --max-time 600 -A "LiasTravelReels" "https://liastravel.com/wp-json/lia/v1/reels-feed-v9?t=$(date +%s)" -o feed.json
+          gh release view city -R ${{ github.repository }} > /dev/null 2>&1 || gh release create city -R ${{ github.repository }} --title "Reels 20″ για έλεγχο" --notes "Δεν χρησιμοποιούνται από το site μέχρι έγκριση" --prerelease
+          gh release download city -p city-done.json -O done.json -R ${{ github.repository }} || echo '{}' > done.json
+          node -e "
+          const fs=require('fs'),f=JSON.parse(fs.readFileSync('feed.json')),d=JSON.parse(fs.readFileSync('done.json'));
+          const L=f.tours.filter(t=>t.dates&&t.dates.length&&!d[t.id]).sort((a,b)=>a.dates[0]<b.dates[0]?-1:1).slice(0,+'${{ inputs.n }}'||30);
+          fs.writeFileSync('ids.txt',L.map(t=>t.id).join(' '));console.log('παρτίδα',L.length,'από',f.tours.length,'· έγιναν ήδη',Object.keys(d).length)"
+      - name: Πλάνα ανά τόπο
+        run: node tools/cityplan.js 30 ids.txt
+      - name: Reels 20″
+        run: node cityreel.js $(cat ids.txt) || true
+      - name: Φύλλο ελέγχου
+        run: |
+          mkdir -p sheet; i=0
+          for f in out/*-city.mp4; do id=$(basename $f -city.mp4)
+            for t in 1.5 6 11 16; do ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf "scale=144:256,drawtext=fontfile=/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf:text=$id:fontsize=14:fontcolor=yellow:x=4:y=236" sheet/$(printf %04d $i)-$t.jpg || true; done; i=$((i+1)); done
+          ls sheet/*.jpg > /dev/null 2>&1 && ffmpeg -v error -y -pattern_type glob -i 'sheet/*.jpg' -vf "tile=12x10:padding=3" -q:v 4 sheet-%02d.jpg || true
+          node -e "
+          const fs=require('fs'),d=JSON.parse(fs.readFileSync('done.json'));
+          for(const f of fs.readdirSync('out'))if(f.endsWith('-city.mp4'))d[f.replace('-city.mp4','')]=new Date().toISOString().slice(0,10);
+          for(const id of fs.readFileSync('ids.txt','utf8').split(/\s+/).filter(Boolean))if(!d[id])d[id]='skip';
+          fs.writeFileSync('city-done.json',JSON.stringify(d));"
+      - name: Ανέβασμα στο release «city»
+        run: |
+          shopt -s nullglob
+          files=(out/*-city.mp4); for ((i=0; i<${#files[@]}; i+=20)); do gh release upload city "${files[@]:i:20}" --clobber -R ${{ github.repository }}; done
+          gh release upload city city-done.json cityplan.json sheet-*.jpg --clobber -R ${{ github.repository }}
