@@ -8,6 +8,9 @@ on:
       n:
         description: 'Πόσες εκδρομές'
         default: '30'
+      ids:
+        description: 'Συγκεκριμένες εκδρομές (ξαναφτιάχνονται)'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -32,7 +35,8 @@ jobs:
           gh release download city -p city-done.json -O done.json -R ${{ github.repository }} || echo '{}' > done.json
           node -e "
           const fs=require('fs'),f=JSON.parse(fs.readFileSync('feed.json')),d=JSON.parse(fs.readFileSync('done.json'));
-          const L=f.tours.filter(t=>t.dates&&t.dates.length&&!d[t.id]).sort((a,b)=>a.dates[0]<b.dates[0]?-1:1).slice(0,+'${{ inputs.n }}'||30);
+          const IDS='${{ inputs.ids }}'.split(/[ ,]+/).filter(Boolean);
+          const L=f.tours.filter(t=>t.dates&&t.dates.length&&(IDS.length?IDS.includes(String(t.id)):!d[t.id])).sort((a,b)=>a.dates[0]<b.dates[0]?-1:1).slice(0,+'${{ inputs.n }}'||30);
           fs.writeFileSync('ids.txt',L.map(t=>t.id).join(' '));console.log('παρτίδα',L.length,'από',f.tours.length,'· έγιναν ήδη',Object.keys(d).length)"
       - name: Πλάνα ανά τόπο
         run: node tools/cityplan.js 30 ids.txt
