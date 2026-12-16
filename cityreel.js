@@ -14,7 +14,10 @@ function steady(f) {
   try {
     const [w, h] = sh('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f]).trim().split(',').map(Number);
     const s = parseFloat(sh('python3', [path.join(__dirname, 'tools', 'shake.py'), f, '3']));
-    const ok = w >= 1080 && h >= 1920 && s <= 0.35; if (!ok) console.log(`REJECT ${path.basename(f)} ${w}x${h} shake=${s}`); return ok;
+    /* 17/12: όχι ασπρόμαυρα πλάνα (μέσος κορεσμός χρώματος πολύ χαμηλός) */
+    let sat = 99;
+    try { const o = execFileSync('sh', ['-c', `ffmpeg -v error -ss 1 -t 2 -i "${f}" -vf "fps=2,scale=270:-2,signalstats,metadata=print:key=lavfi.signalstats.SATAVG:file=-" -f null - 2>/dev/null | grep -o 'SATAVG=[0-9.]*' | cut -d= -f2`]).toString().trim().split(/\s+/).map(Number).filter(x => !isNaN(x)); if (o.length) sat = o.reduce((a, b) => a + b, 0) / o.length; } catch (e) { }
+    const ok = w >= 1080 && h >= 1920 && s <= 0.35 && sat >= 3; if (!ok) console.log(`REJECT ${path.basename(f)} ${w}x${h} shake=${s} sat=${sat.toFixed(1)}`); return ok;
   } catch (e) { return true; }
 }
 function lines(t, route) {

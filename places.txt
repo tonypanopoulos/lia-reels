@@ -176,10 +176,6 @@
 Σίδνεϊ=Sydney
 Σαγκάη=Shanghai
 Σαιν Μαλό=Saint Malo
-Σαιν Μόριτζ=St Moritz
-Σαιν Μόριτς=St Moritz
-Σαιντ Μόριτζ=St Moritz
-Σεν Μόριτζ=St Moritz
 Σαμαρκάνδη=Samarkand
 Σαν Σεμπαστιάν=San Sebastian
 Σαν Φρανσίσκο=San Francisco
