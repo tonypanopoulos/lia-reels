@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['reels.js', 'render.js', 'video.js', 'outro.js', 'logo-hd.png', 'tools/shake.py', 'services.json']
+    paths: ['reels.js', 'render.js', 'video.js', 'outro.js', 'logo-hd.png', 'tools/shake.py', 'services.json', 'cityreel.js', 'places.txt', 'city-bad.txt', 'px-cache.json', 'tools/cityplan.js', 'scripts/**']
 permissions:
   contents: write
 concurrency:
@@ -29,12 +29,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release download reels -p manifest.json -O prev.json -R ${{ github.repository }} || echo '{}' > prev.json
+      - name: Πλάνα ανά τόπο (reels 20″ εκδρομών)
+        run: node tools/cityplan.js 5 || echo '{}' > cityplan.json
       - uses: actions/upload-artifact@v4
         with:
           name: input
           path: |
             feed.json
             prev.json
+            cityplan.json
   render:
     needs: prep
     runs-on: ubuntu-latest
@@ -86,3 +89,17 @@ jobs:
           for ((i=0; i<${#files[@]}; i+=20)); do gh release upload reels "${files[@]:i:20}" --clobber -R ${{ github.repository }}; done
           while read -r k; do [ -n "$k" ] && gh release delete-asset reels "$k" -y -R ${{ github.repository }} || true; done < removed.txt
           gh release upload reels manifest.json --clobber -R ${{ github.repository }}
+      - name: Φύλλο ελέγχου νέων reels 20″ (για τον καθημερινό έλεγχο πλάνων)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob; D=$(date +%Y%m%d); ids=()
+          for f in out/[0-9]*-reel.mp4; do ids+=("$f"); done
+          [ ${#ids[@]} -eq 0 ] && exit 0
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          mkdir -p sheet; i=0
+          for f in "${ids[@]}"; do id=$(basename $f -reel.mp4)
+            for t in 1.5 6 11 16; do ffmpeg -nostdin -v error -y -ss $t -i $f -frames:v 1 -vf "scale=144:256,drawtext=fontfile=/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf:text=$id:fontsize=14:fontcolor=yellow:x=4:y=236" sheet/$(printf %04d $i)-$t.jpg || true; done; i=$((i+1)); done
+          ffmpeg -nostdin -v error -y -pattern_type glob -i 'sheet/*.jpg' -vf "tile=12x10:padding=3" -q:v 4 review-$D-%02d.jpg || true
+          printf '%s\n' "${ids[@]}" | xargs -n1 basename | sed 's/-reel.mp4//' > review-$D.txt
+          gh release upload reels review-$D-*.jpg review-$D.txt --clobber -R ${{ github.repository }} || true

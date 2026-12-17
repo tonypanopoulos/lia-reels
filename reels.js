@@ -6,6 +6,9 @@
 const fs = require('fs'), path = require('path');
 const R = require('./render'), V = require('./video');
 const STYLE = 'v9';
+/* 17/12/2026 (Tony: «βγάλε τα παλιά, βάλε αυτά»): εκδρομές → reel 20″ με πλάνα ανά τόπο (cityreel.js + cityplan.json). Αν δεν βγει, μένει το 15″. */
+const CITY = fs.existsSync('cityplan.json') ? JSON.parse(fs.readFileSync('cityplan.json', 'utf8')) : {};
+const CR = require('./cityreel');
 const arg = k => (process.argv.find(a => a.startsWith('--' + k + '=')) || '').split('=')[1];
 const [SK, SN] = (arg('shard') || '0/1').split('/').map(Number);
 const feed = JSON.parse(fs.readFileSync('feed.json', 'utf8'));
@@ -137,9 +140,17 @@ async function clipsOf(urls) {
   for (const [ix, j] of jobs.entries()) {
     if (ix % SN !== SK) continue;
     if (feed._only && !(j.kind === 'svc' ? feed._only.includes(j.s.slug) : feed._only.includes(j.t.id))) continue;
-    const hash = (j.kind === 'svc' ? require('crypto').createHash('md5').update(JSON.stringify(j.s)).digest('hex') : require('crypto').createHash('md5').update(j.t.hash + tourClips(j.t).slice(0, 4).join() + (shortTitle(j.t.title) !== shortTitleV9(j.t.title) ? '|t2' : '')).digest('hex')) + STYLE;
+    const plan = j.kind === 'tour' ? CITY[j.t.id] : null;
+    const hash = (j.kind === 'svc' ? require('crypto').createHash('md5').update(JSON.stringify(j.s)).digest('hex') : require('crypto').createHash('md5').update(j.t.hash + tourClips(j.t).slice(0, 4).join() + (shortTitle(j.t.title) !== shortTitleV9(j.t.title) ? '|t2' : '') + (plan ? '|c20' + JSON.stringify(plan) : '')).digest('hex')) + STYLE;
     if (prev[j.key] && prev[j.key].hash === hash) { console.log('SKIP', j.key); continue; }
     const t0 = Date.now();
+    if (plan) {
+      try {
+        await CR.one(j.t, plan, OUTV, path.join(R.OUT, j.key));
+        done[j.key] = { hash, kind: 'tour', id: j.t.id, d: j.t.dates, p: j.t.price, c20: 1 };
+        console.log(`OK20 ${j.key} ${((Date.now() - t0) / 1000).toFixed(1)}s`); continue;
+      } catch (e) { console.log(`C20-ERR ${j.key}: ${String(e.message || e).slice(0, 200)} → 15″`); }
+    }
     try {
       const bg = await clipsOf(j.kind === 'svc' ? j.s.clips : tourClips(j.t));
       if (!bg) { console.log('NOVID', j.key); continue; }
