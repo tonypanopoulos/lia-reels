@@ -11,6 +11,9 @@ on:
       ids:
         description: 'Συγκεκριμένες εκδρομές (ξαναφτιάχνονται)'
         default: ''
+      all:
+        description: 'yes = ξαναφτιάξε όλες (νέα φίλτρα)'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -54,7 +57,7 @@ jobs:
           const fs=require('fs'),f=JSON.parse(fs.readFileSync('feed.json')),d={};
           for(const x of fs.readdirSync('dn'))Object.assign(d,JSON.parse(fs.readFileSync('dn/'+x)));
           const IDS='${{ inputs.ids }}'.split(/[ ,]+/).filter(Boolean);
-          const L=f.tours.filter(t=>t.dates&&t.dates.length&&(IDS.length?IDS.includes(String(t.id)):!d[t.id])).sort((a,b)=>a.dates[0]<b.dates[0]?-1:1).slice(0,+'${{ inputs.n }}'||30);
+          const L=f.tours.filter(t=>t.dates&&t.dates.length&&(IDS.length?IDS.includes(String(t.id)):('${{ inputs.all }}'==='yes'||!d[t.id]))).sort((a,b)=>a.dates[0]<b.dates[0]?-1:1).slice(0,+'${{ inputs.n }}'||30);
           const mine=L.filter((t,i)=>i%10===${{ matrix.k }});
           fs.writeFileSync('ids.txt',mine.map(t=>t.id).join(' '));console.log('κομμάτι',mine.length,'· παρτίδα',L.length,'· έγιναν ήδη',Object.keys(d).length)"
       - name: Εργαλεία
