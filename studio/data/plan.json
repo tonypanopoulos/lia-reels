@@ -1,4 +1,1111 @@
 {
+"23565": {
+"kick": "",
+"big": "Γύρος Ισπανίας",
+"sub": "Βαρκελώνη, Βαλένθια, Μαδρίτη και Σαραγόσα",
+"slides": [],
+"hero": "Βαρκελώνη",
+"clips": [
+[
+null,
+[
+35134132,
+"https://videos.pexels.com/video-files/35134132/14883886_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Βαλένθια",
+[
+36438494,
+"https://videos.pexels.com/video-files/36438494/15451885_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μαδρίτη",
+[
+39416791,
+"https://videos.pexels.com/video-files/39416791/16783264_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Σαραγόσα",
+[
+40226281,
+"https://videos.pexels.com/video-files/40226281/17181033_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βαρκελώνη",
+[
+35134157,
+"https://videos.pexels.com/video-files/35134157/14883899_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37683889,
+"https://videos.pexels.com/video-files/37683889/15976942_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34653197,
+"https://videos.pexels.com/video-files/34653197/14687788_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25318": {
+"kick": "",
+"big": "Αυτοκρατορικό Μαρόκο",
+"sub": "Μαρακές, Καζαμπλάνκα, Φεζ και Έρημος Σαχάρα",
+"slides": [],
+"hero": "Καζαμπλάνκα",
+"clips": [
+[
+null,
+[
+19995246,
+"https://videos.pexels.com/video-files/19995246/19995246-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μαρακές",
+[
+18604916,
+"https://videos.pexels.com/video-files/18604916/18604916-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Φεζ",
+[
+34745806,
+"https://videos.pexels.com/video-files/34745806/14729742_1440_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Έρημος Σαχάρα",
+[
+36216582,
+"https://videos.pexels.com/video-files/36216582/15358132_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καζαμπλάνκα",
+[
+39727713,
+"https://videos.pexels.com/video-files/39727713/16940718_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7912634,
+"https://videos.pexels.com/video-files/7912634/7912634-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36259621,
+"https://videos.pexels.com/video-files/36259621/15376272_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25382": {
+"kick": "",
+"big": "Πανόραμα Μαρόκου",
+"sub": "Μαρακές, Καζαμπλάνκα, Φεζ και Έρημος Σαχάρα",
+"slides": [],
+"hero": "Φεζ",
+"clips": [
+[
+null,
+[
+34745806,
+"https://videos.pexels.com/video-files/34745806/14729742_1440_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μαρακές",
+[
+18604916,
+"https://videos.pexels.com/video-files/18604916/18604916-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Καζαμπλάνκα",
+[
+19995246,
+"https://videos.pexels.com/video-files/19995246/19995246-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Έρημος Σαχάρα",
+[
+36216582,
+"https://videos.pexels.com/video-files/36216582/15358132_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7912634,
+"https://videos.pexels.com/video-files/7912634/7912634-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39727713,
+"https://videos.pexels.com/video-files/39727713/16940718_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36259621,
+"https://videos.pexels.com/video-files/36259621/15376272_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"26514": {
+"kick": "",
+"big": "Μπενελούξ",
+"sub": "Άμστερνταμ, Βρυξέλλες, Γάνδη και Μπρυζ",
+"slides": [],
+"hero": "Μπρυζ",
+"clips": [
+[
+null,
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Άμστερνταμ",
+[
+29588227,
+"https://videos.pexels.com/video-files/29588227/12736140_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Γάνδη",
+[
+33587991,
+"https://videos.pexels.com/video-files/33587991/14277615_1440_2560_24fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+37152745,
+"https://videos.pexels.com/video-files/37152745/15739271_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+28349554,
+"https://videos.pexels.com/video-files/28349554/12364750_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37620187,
+"https://videos.pexels.com/video-files/37620187/15945838_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"28970": {
+"kick": "Γιορτές",
+"big": "Παρίσι",
+"sub": "",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βερσαλλίες",
+[
+28721183,
+"https://videos.pexels.com/video-files/28721183/12460443_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29720084,
+"https://videos.pexels.com/video-files/29720084/12778685_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"32669": {
+"kick": "",
+"big": "Νίκαια",
+"sub": "Μονακό, Μασσαλία και Προβηγκία",
+"slides": [],
+"hero": "Νίκαια",
+"clips": [
+[
+null,
+[
+39416053,
+"https://videos.pexels.com/video-files/39416053/16782865_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μονακό",
+[
+27808318,
+"https://videos.pexels.com/video-files/27808318/12229236_2160_3840_59fps.mp4",
+0,
+""
+]
+],
+[
+"Μασσαλία",
+[
+34298149,
+"https://videos.pexels.com/video-files/34298149/14530663_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Προβηγκία",
+[
+15204407,
+"https://videos.pexels.com/video-files/15204407/15204407-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νίκαια",
+[
+39200565,
+"https://videos.pexels.com/video-files/39200565/16680086_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31873238,
+"https://videos.pexels.com/video-files/31873238/13576935_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34326414,
+"https://videos.pexels.com/video-files/34326414/14542377_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24735": {
+"kick": "",
+"big": "Μπαλί",
+"sub": "Ούμπουντ και Ηφαίστειο Κινταμάνι",
+"slides": [],
+"hero": "Μπαλί",
+"clips": [
+[
+null,
+[
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
+]
+],
+[
+"Ούμπουντ",
+[
+29582795,
+"https://videos.pexels.com/video-files/29582795/12732937_2160_3840_25fps.mp4",
+10,
+"breathtaking-aerial-view-of-tegalalang-rice-terraces-29582795"
+]
+],
+[
+"Ηφαίστειο Κινταμάνι",
+[
+13601008,
+"https://videos.pexels.com/video-files/13601008/13601008-hd_1080_1920_30fps.mp4",
+17,
+"active-volcano-13601008"
+]
+],
+[
+"Μπαλί",
+[
+39841118,
+"https://videos.pexels.com/video-files/39841118/16996265_1080_1920_30fps.mp4",
+9,
+"scenic-ocean-arch-at-tanah-lot-bali-39841118"
+]
+],
+[
+null,
+[
+36012297,
+"https://videos.pexels.com/video-files/36012297/15270520_1440_2560_30fps.mp4",
+18,
+"lush-green-rice-terraces-in-bali-aerial-view-36012297"
+]
+],
+[
+null,
+[
+10882942,
+"https://videos.pexels.com/video-files/10882942/10882942-hd_1080_1920_30fps.mp4",
+8,
+"white-fluffy-clouds-over-mountains-10882942"
+]
+],
+[
+null,
+[
+28051431,
+"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
+21,
+"bali-swing-28051431"
+]
+]
+]
+},
+"25317": {
+"kick": "",
+"big": "Ιουλιανές Άλπεις",
+"sub": "Βιέννη, Λίμνη Μπλεντ, Χάλστατ και Λιουμπλιάνα",
+"slides": [],
+"hero": "Χάλστατ",
+"clips": [
+[
+null,
+[
+37497611,
+"https://videos.pexels.com/video-files/37497611/15885734_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βιέννη",
+[
+35370424,
+"https://videos.pexels.com/video-files/35370424/14986435_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λίμνη Μπλεντ",
+[
+37131409,
+"https://videos.pexels.com/video-files/37131409/15730371_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λιουμπλιάνα",
+[
+36660813,
+"https://videos.pexels.com/video-files/36660813/15542032_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Χάλστατ",
+[
+35374229,
+"https://videos.pexels.com/video-files/35374229/14988277_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31170694,
+"https://videos.pexels.com/video-files/31170694/13316198_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36707553,
+"https://videos.pexels.com/video-files/36707553/15558881_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25321": {
+"kick": "",
+"big": "Εορταστικό Παρίσι",
+"sub": "Παρίσι, Νορμανδία και Λούβρο",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νορμανδία",
+[
+32489929,
+"https://videos.pexels.com/video-files/32489929/13854667_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Λούβρο",
+[
+26705185,
+"https://videos.pexels.com/video-files/26705185/11989570_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31602963,
+"https://videos.pexels.com/video-files/31602963/13465859_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29102001,
+"https://videos.pexels.com/video-files/29102001/12572805_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"23916": {
+"kick": "",
+"big": "Κάιρο",
+"sub": "Πυραμίδες της Γκίζας, Κρουαζιέρα στον Νείλο και Αλεξάνδρεια",
+"slides": [],
+"hero": "Πυραμίδες της Γκίζας",
+"clips": [
+[
+null,
+[
+19502910,
+"https://videos.pexels.com/video-files/19502910/19502910-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρουαζιέρα στον Νείλο",
+[
+35879466,
+"https://videos.pexels.com/video-files/35879466/15216597_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Αλεξάνδρεια",
+[
+5973393,
+"https://videos.pexels.com/video-files/5973393/5973393-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Πυραμίδες της Γκίζας",
+[
+19502488,
+"https://videos.pexels.com/video-files/19502488/19502488-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35695256,
+"https://videos.pexels.com/video-files/35695256/15128195_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34556840,
+"https://videos.pexels.com/video-files/34556840/14642331_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34739427,
+"https://videos.pexels.com/video-files/34739427/14726537_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"23920": {
+"kick": "",
+"big": "Ρώμη Πολυτελείας",
+"sub": "Ρώμη, Βενετία, Βατικανό και Νάπολη",
+"slides": [],
+"hero": "Ρώμη",
+"clips": [
+[
+null,
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βενετία",
+[
+36398876,
+"https://videos.pexels.com/video-files/36398876/15435621_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βατικανό",
+[
+38785989,
+"https://videos.pexels.com/video-files/38785989/16481667_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νάπολη",
+[
+30114575,
+"https://videos.pexels.com/video-files/30114575/12915632_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+18493893,
+"https://videos.pexels.com/video-files/18493893/18493893-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32175559,
+"https://videos.pexels.com/video-files/32175559/13721006_2160_3840_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24720": {
+"kick": "",
+"big": "Ρώμη",
+"sub": "",
+"slides": [],
+"hero": "Ρώμη",
+"clips": [
+[
+null,
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βατικανό",
+[
+38785989,
+"https://videos.pexels.com/video-files/38785989/16481667_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32175559,
+"https://videos.pexels.com/video-files/32175559/13721006_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36395319,
+"https://videos.pexels.com/video-files/36395319/15434237_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+38405556,
+"https://videos.pexels.com/video-files/38405556/16307830_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25275": {
+"kick": "",
+"big": "Αίγυπτος",
+"sub": "Πυραμίδες της Γκίζας, Αλεξάνδρεια, Λούξορ, Κρουαζιέρα στον Νείλο και Ασουάν",
+"slides": [],
+"hero": "Πυραμίδες της Γκίζας",
+"clips": [
+[
+null,
+[
+19502910,
+"https://videos.pexels.com/video-files/19502910/19502910-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Αλεξάνδρεια",
+[
+5973393,
+"https://videos.pexels.com/video-files/5973393/5973393-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Λούξορ",
+[
+11276580,
+"https://videos.pexels.com/video-files/11276580/11276580-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρουαζιέρα στον Νείλο",
+[
+35879466,
+"https://videos.pexels.com/video-files/35879466/15216597_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Πυραμίδες της Γκίζας",
+[
+19502488,
+"https://videos.pexels.com/video-files/19502488/19502488-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34556840,
+"https://videos.pexels.com/video-files/34556840/14642331_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25423": {
+"kick": "",
+"big": "Μεσαιωνική Μπρυζ",
+"sub": "Βρυξέλλες, Μπρυζ και Γάνδη",
+"slides": [],
+"hero": "Μπρυζ",
+"clips": [
+[
+null,
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Γάνδη",
+[
+33587991,
+"https://videos.pexels.com/video-files/33587991/14277615_1440_2560_24fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+37152745,
+"https://videos.pexels.com/video-files/37152745/15739271_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37620187,
+"https://videos.pexels.com/video-files/37620187/15945838_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33622968,
+"https://videos.pexels.com/video-files/33622968/14290027_2160_3840_24fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25480": {
+"kick": "",
+"big": "Μπενελούξ",
+"sub": "Άμστερνταμ, Βρυξέλλες, Λουξεμβούργο, Γάνδη και Μπρυζ",
+"slides": [],
+"hero": "Λουξεμβούργο",
+"clips": [
+[
+null,
+[
+38278146,
+"https://videos.pexels.com/video-files/38278146/16253209_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Άμστερνταμ",
+[
+29588227,
+"https://videos.pexels.com/video-files/29588227/12736140_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Γάνδη",
+[
+33587991,
+"https://videos.pexels.com/video-files/33587991/14277615_1440_2560_24fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Λουξεμβούργο",
+[
+37620200,
+"https://videos.pexels.com/video-files/37620200/15946082_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+28349554,
+"https://videos.pexels.com/video-files/28349554/12364750_2160_3840_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"27189": {
+"kick": "",
+"big": "Μαδρίτη & Ανδαλουσία",
+"sub": "Μαδρίτη, Άβιλα, Σεβίλλη και Γρανάδα",
+"slides": [],
+"hero": "Μαδρίτη",
+"clips": [
+[
+null,
+[
+39416791,
+"https://videos.pexels.com/video-files/39416791/16783264_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Άβιλα",
+[
+39611180,
+"https://videos.pexels.com/video-files/39611180/16883412_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Σεβίλλη",
+[
+41550750,
+"https://videos.pexels.com/video-files/41550750/17818905_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Γρανάδα",
+[
+39243752,
+"https://videos.pexels.com/video-files/39243752/16699622_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Μαδρίτη",
+[
+34653197,
+"https://videos.pexels.com/video-files/34653197/14687788_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32077532,
+"https://videos.pexels.com/video-files/32077532/13673648_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35390620,
+"https://videos.pexels.com/video-files/35390620/14994822_1080_1920_60fps.mp4",
+0,
+""
+]
+]
+]
+},
 "32638": {
 "kick": "",
 "big": "Κίνα",
@@ -163,10 +1270,10 @@ null,
 [
 null,
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -208,10 +1315,10 @@ null,
 [
 "Ιμαλάια",
 [
-38246025,
-"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+38246027,
+"https://videos.pexels.com/video-files/38246027/16240038_1080_1920_30fps.mp4",
 20,
-"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
+"majestic-himalayan-mountain-timelapse-38246027"
 ]
 ],
 [
@@ -334,6 +1441,258 @@ null,
 "https://videos.pexels.com/video-files/30061654/12894298_1080_1920_60fps.mp4",
 6,
 "iconic-taj-mahal-with-visiting-tourists-30061654"
+]
+]
+]
+},
+"25343": {
+"kick": "",
+"big": "Πανόραμα Νεπάλ",
+"sub": "Κατμαντού και Ποκάρα",
+"slides": [],
+"hero": "Ποκάρα",
+"clips": [
+[
+null,
+[
+36079509,
+"https://videos.pexels.com/video-files/36079509/15301213_2160_3840_25fps.mp4",
+13,
+"serene-lake-view-with-vibrant-flowers-36079509"
+]
+],
+[
+"Κατμαντού",
+[
+28863618,
+"https://videos.pexels.com/video-files/28863618/12498237_2160_3840_32fps.mp4",
+16,
+"boudhanath-stupa-tower-in-kathmandu-nepal-28863618"
+]
+],
+[
+"Ποκάρα",
+[
+39458357,
+"https://videos.pexels.com/video-files/39458357/16805901_2160_3840_60fps.mp4",
+30,
+"tranquil-boats-moored-on-serene-lake-in-nepal-39458357"
+]
+],
+[
+null,
+[
+36059788,
+"https://videos.pexels.com/video-files/36059788/15292592_2160_3840_30fps.mp4",
+22,
+"swayambhunath-stupa-in-kathmandu-nepal-36059788"
+]
+],
+[
+null,
+[
+38754553,
+"https://videos.pexels.com/video-files/38754553/16465518_2160_3840_60fps.mp4",
+15,
+"historic-basantapur-durbar-square-in-kathmandu-38754553"
+]
+]
+]
+},
+"25418": {
+"kick": "",
+"big": "Κρακοβία και Βαρσοβία",
+"sub": "Βαρσοβία και Κρακοβία",
+"slides": [],
+"hero": "Κρακοβία",
+"clips": [
+[
+null,
+[
+19970994,
+"https://videos.pexels.com/video-files/19970994/19970994-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βαρσοβία",
+[
+31839012,
+"https://videos.pexels.com/video-files/31839012/13564351_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρακοβία",
+[
+36393438,
+"https://videos.pexels.com/video-files/36393438/15433508_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34924499,
+"https://videos.pexels.com/video-files/34924499/14793954_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7317779,
+"https://videos.pexels.com/video-files/7317779/7317779-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25522": {
+"kick": "",
+"big": "Γύρος Ελβετίας",
+"sub": "Γκστάαντ, Ιντερλάκεν, Λουκέρνη και Ζυρίχη",
+"slides": [],
+"hero": "Λουκέρνη",
+"clips": [
+[
+null,
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Γκστάαντ",
+[
+38766745,
+"https://videos.pexels.com/video-files/38766745/16471619_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ιντερλάκεν",
+[
+13600044,
+"https://videos.pexels.com/video-files/13600044/13600044-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+38782680,
+"https://videos.pexels.com/video-files/38782680/16479519_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29070121,
+"https://videos.pexels.com/video-files/29070121/12564326_1080_1920_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"23352": {
+"kick": "",
+"big": "Αίγυπτος",
+"sub": "Πυραμίδες της Γκίζας, Λούξορ, Αλεξάνδρεια και Κρουαζιέρα στον Νείλο",
+"slides": [],
+"hero": "Πυραμίδες της Γκίζας",
+"clips": [
+[
+null,
+[
+19502910,
+"https://videos.pexels.com/video-files/19502910/19502910-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούξορ",
+[
+11276580,
+"https://videos.pexels.com/video-files/11276580/11276580-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Αλεξάνδρεια",
+[
+5973393,
+"https://videos.pexels.com/video-files/5973393/5973393-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Κρουαζιέρα στον Νείλο",
+[
+35879466,
+"https://videos.pexels.com/video-files/35879466/15216597_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Πυραμίδες της Γκίζας",
+[
+19502488,
+"https://videos.pexels.com/video-files/19502488/19502488-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34556840,
+"https://videos.pexels.com/video-files/34556840/14642331_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35695256,
+"https://videos.pexels.com/video-files/35695256/15128195_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -856,6 +2215,78 @@ null,
 ],
 "hero": "Μπαγκάν"
 },
+"22417": {
+"kick": "",
+"big": "Αργεντινή & Βραζιλία",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "24947": {
 "kick": "",
 "big": "Ινδία",
@@ -965,6 +2396,69 @@ null,
 "https://videos.pexels.com/video-files/35460013/15023326_2160_3840_30fps.mp4",
 8,
 "exploring-humayun-s-tomb-in-delhi-35460013"
+]
+]
+]
+},
+"32690": {
+"kick": "",
+"big": "Αίγυπτος",
+"sub": "Λούξορ, Κρουαζιέρα στον Νείλο, Ασουάν, Πυραμίδες της Γκίζας και Αλεξάνδρεια",
+"slides": [],
+"hero": "Πυραμίδες της Γκίζας",
+"clips": [
+[
+null,
+[
+19502910,
+"https://videos.pexels.com/video-files/19502910/19502910-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούξορ",
+[
+11276580,
+"https://videos.pexels.com/video-files/11276580/11276580-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρουαζιέρα στον Νείλο",
+[
+35879466,
+"https://videos.pexels.com/video-files/35879466/15216597_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Αλεξάνδρεια",
+[
+5973393,
+"https://videos.pexels.com/video-files/5973393/5973393-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Πυραμίδες της Γκίζας",
+[
+19502488,
+"https://videos.pexels.com/video-files/19502488/19502488-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35695256,
+"https://videos.pexels.com/video-files/35695256/15128195_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -1168,15 +2662,6 @@ null,
 ],
 [
 "Ελ Νίδο",
-[
-36306625,
-"https://videos.pexels.com/video-files/36306625/15396931_1080_1920_30fps.mp4",
-14,
-"tropical-island-boat-tour-with-scenic-views-36306625"
-]
-],
-[
-null,
 [
 36306625,
 "https://videos.pexels.com/video-files/36306625/15396931_1080_1920_30fps.mp4",
@@ -1534,6 +3019,150 @@ null,
 ]
 ]
 },
+"30868": {
+"kick": "",
+"big": "Παρίσι",
+"sub": "Λούβρο και Νορμανδία",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούβρο",
+[
+26705185,
+"https://videos.pexels.com/video-files/26705185/11989570_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νορμανδία",
+[
+32489929,
+"https://videos.pexels.com/video-files/32489929/13854667_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29102001,
+"https://videos.pexels.com/video-files/29102001/12572805_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31602963,
+"https://videos.pexels.com/video-files/31602963/13465859_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"32472": {
+"kick": "",
+"big": "Αρχαία Αίγυπτος",
+"sub": "Πυραμίδες της Γκίζας, Λούξορ, Αλεξάνδρεια και Κρουαζιέρα στον Νείλο",
+"slides": [],
+"hero": "Πυραμίδες της Γκίζας",
+"clips": [
+[
+null,
+[
+19502910,
+"https://videos.pexels.com/video-files/19502910/19502910-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούξορ",
+[
+11276580,
+"https://videos.pexels.com/video-files/11276580/11276580-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Αλεξάνδρεια",
+[
+5973393,
+"https://videos.pexels.com/video-files/5973393/5973393-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Κρουαζιέρα στον Νείλο",
+[
+35879466,
+"https://videos.pexels.com/video-files/35879466/15216597_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Πυραμίδες της Γκίζας",
+[
+19502488,
+"https://videos.pexels.com/video-files/19502488/19502488-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34556840,
+"https://videos.pexels.com/video-files/34556840/14642331_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35695256,
+"https://videos.pexels.com/video-files/35695256/15128195_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "23460": {
 "kick": "",
 "big": "Κορέα & Ιαπωνία",
@@ -1612,10 +3241,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -1643,6 +3272,150 @@ null,
 "https://videos.pexels.com/video-files/31358763/13381975_1080_1920_60fps.mp4",
 9,
 "scenic-view-of-traditional-japanese-temple-and-garden-31358763"
+]
+]
+]
+},
+"30632": {
+"kick": "",
+"big": "Ελβετική Μαγεία",
+"sub": "Τρένο των Άλπεων, Λουκέρνη, Ζυρίχη και Μόναχο",
+"slides": [],
+"hero": "Τρένο των Άλπεων",
+"clips": [
+[
+null,
+[
+36041445,
+"https://videos.pexels.com/video-files/36041445/15285130_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μόναχο",
+[
+37584060,
+"https://videos.pexels.com/video-files/37584060/15928096_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Τρένο των Άλπεων",
+[
+33841183,
+"https://videos.pexels.com/video-files/33841183/14361463_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29223604,
+"https://videos.pexels.com/video-files/29223604/12613912_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"23254": {
+"kick": "",
+"big": "Παρίσι",
+"sub": "Λούβρο και Βερσαλλίες",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούβρο",
+[
+26705185,
+"https://videos.pexels.com/video-files/26705185/11989570_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βερσαλλίες",
+[
+28721183,
+"https://videos.pexels.com/video-files/28721183/12460443_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29102001,
+"https://videos.pexels.com/video-files/29102001/12572805_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29720084,
+"https://videos.pexels.com/video-files/29720084/12778685_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -1723,15 +3496,6 @@ null,
 ]
 ],
 [
-"Δέλτα του Μεκόνγκ",
-[
-27969410,
-"https://videos.pexels.com/video-files/27969410/12276209_1080_1920_30fps.mp4",
-9,
-"a-boat-is-traveling-through-a-flooded-area-27969410"
-]
-],
-[
 "Ανόι",
 [
 34549875,
@@ -1756,6 +3520,15 @@ null,
 "https://videos.pexels.com/video-files/39909277/17026646_1080_1920_60fps.mp4",
 8,
 "charming-yellow-lantern-alley-in-hoi-an-39909277"
+]
+],
+[
+"Χουέ",
+[
+38488829,
+"https://videos.pexels.com/video-files/38488829/16345835_1080_1920_60fps.mp4",
+10,
+"flag-flies-over-historic-hue-citadel-vietnam-38488829"
 ]
 ],
 [
@@ -2326,10 +4099,10 @@ null,
 [
 "Ποκάρα",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+39458357,
+"https://videos.pexels.com/video-files/39458357/16805901_2160_3840_60fps.mp4",
+30,
+"tranquil-boats-moored-on-serene-lake-in-nepal-39458357"
 ]
 ],
 [
@@ -2348,6 +4121,69 @@ null,
 "https://videos.pexels.com/video-files/37564493/15917628_2160_3840_30fps.mp4",
 12,
 "patan-durbar-square-with-krishna-temple-in-nepal-37564493"
+]
+]
+]
+},
+"29047": {
+"kick": "",
+"big": "Μεσαιωνική Μπρυζ",
+"sub": "Μπρυζ, Γάνδη και Βρυξέλλες",
+"slides": [],
+"hero": "Μπρυζ",
+"clips": [
+[
+null,
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Γάνδη",
+[
+33587991,
+"https://videos.pexels.com/video-files/33587991/14277615_1440_2560_24fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+37152745,
+"https://videos.pexels.com/video-files/37152745/15739271_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37620187,
+"https://videos.pexels.com/video-files/37620187/15945838_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33622968,
+"https://videos.pexels.com/video-files/33622968/14290027_2160_3840_24fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -2465,6 +4301,78 @@ null,
 ]
 ]
 },
+"32644": {
+"kick": "",
+"big": "Ταϊλάνδη & Σιγκαπούρη",
+"sub": "Μπανγκόκ, Πουκέτ και Σιγκαπούρη",
+"slides": [],
+"hero": "Σιγκαπούρη",
+"clips": [
+[
+null,
+[
+3502581,
+"https://videos.pexels.com/video-files/3502581/3502581-hd_1080_1920_30fps.mp4",
+114,
+"people-gathering-beside-the-lion-fountain-in-singapore-3502581"
+]
+],
+[
+"Μπανγκόκ",
+[
+29635659,
+"https://videos.pexels.com/video-files/29635659/12751204_2160_3840_60fps.mp4",
+30,
+"aerial-view-of-bangkok-s-skyline-29635659"
+]
+],
+[
+"Πουκέτ",
+[
+31874294,
+"https://videos.pexels.com/video-files/31874294/13577385_1080_1920_30fps.mp4",
+15,
+"stunning-sandy-beach-aerial-view-31874294"
+]
+],
+[
+"Σιγκαπούρη",
+[
+32103493,
+"https://videos.pexels.com/video-files/32103493/13685904_1080_1920_30fps.mp4",
+22,
+"stunning-aerial-view-of-singapore-skyline-32103493"
+]
+],
+[
+null,
+[
+29529916,
+"https://videos.pexels.com/video-files/29529916/12711296_2160_3840_30fps.mp4",
+60,
+"busy-bangkok-intersection-with-skyscrapers-29529916"
+]
+],
+[
+null,
+[
+36407299,
+"https://videos.pexels.com/video-files/36407299/15438494_2160_3840_30fps.mp4",
+17,
+"tropical-beach-day-with-clear-waters-36407299"
+]
+],
+[
+null,
+[
+17815308,
+"https://videos.pexels.com/video-files/17815308/17815308-hd_1080_1920_60fps.mp4",
+11,
+"singapore-changi-airport-17815308"
+]
+]
+]
+},
 "23359": {
 "kick": "",
 "big": "Μεγάλο Πανόραμα Κίνας",
@@ -2578,17 +4486,89 @@ null,
 ]
 ]
 },
+"25245": {
+"kick": "",
+"big": "Βραζιλία & Αργεντινή",
+"sub": "Ρίο ντε Τζανέιρο, Καταρράκτες Ιγκουασού και Μπουένος Άιρες",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35532040,
+"https://videos.pexels.com/video-files/35532040/15053197_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "25397": {
 "kick": "",
 "big": "Λάος και Καμπότζη",
-"sub": "Βιεντιάν, Λουάνγκ Πραμπάνγκ, Άνγκορ Βατ, Λίμνη Τονλέ Σαπ και Δέλτα του Μεκόνγκ",
+"sub": "Βιεντιάν, Λουάνγκ Πραμπάνγκ, Άνγκορ Βατ, Λίμνη Τονλέ Σαπ και Πνομ Πενχ",
 "slides": [
 [
 null,
 [
-31344203,
-2954,
-3693
+2649167,
+3039,
+4052
 ]
 ],
 [
@@ -2608,79 +4588,24 @@ null,
 ]
 ],
 [
-"Άνγκορ Βατ",
-[
-2649167,
-3039,
-4052
-]
-],
-[
 "Λίμνη Τονλέ Σαπ",
 [
 19063400,
 2268,
 4032
 ]
-]
-],
-"hero": "Δέλτα του Μεκόνγκ",
-"clips": [
-[
-null,
-[
-27969410,
-"https://videos.pexels.com/video-files/27969410/12276209_1080_1920_30fps.mp4",
-9,
-"a-boat-is-traveling-through-a-flooded-area-27969410"
-]
 ],
 [
-"Βιεντιάν",
+"Πνομ Πενχ",
 [
-37848561,
-"https://videos.pexels.com/video-files/37848561/16055384_1080_1920_30fps.mp4",
-41,
-"motorcyclists-ride-near-patuxai-monument-in-vientiane-37848561"
+40232759,
+2667,
+4000
+]
 ]
 ],
-[
-"Άνγκορ Βατ",
-[
-29274391,
-"https://videos.pexels.com/video-files/29274391/12627098_2160_3840_60fps.mp4",
-5,
-"breathtaking-view-of-angkor-wat-in-cambodia-29274391"
-]
-],
-[
-"Δέλτα του Μεκόνγκ",
-[
-39062440,
-"https://videos.pexels.com/video-files/39062440/16623259_2160_3840_60fps.mp4",
-18,
-"aerial-river-scene-at-twilight-39062440"
-]
-],
-[
-null,
-[
-29274440,
-"https://videos.pexels.com/video-files/29274440/12627198_2160_3840_60fps.mp4",
-6,
-"exploring-the-majestic-angkor-wat-temple-29274440"
-]
-],
-[
-null,
-[
-29302429,
-"https://videos.pexels.com/video-files/29302429/12636412_2160_3840_60fps.mp4",
-6,
-"exploring-iconic-angkor-temple-architecture-29302429"
-]
-]
-]
+"hero": "Άνγκορ Βατ",
+"clips": []
 },
 "28601": {
 "kick": "",
@@ -2791,6 +4716,78 @@ null,
 "https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
 31,
 "aerial-view-of-kuala-lumpur-cityscape-37248617"
+]
+]
+]
+},
+"24908": {
+"kick": "",
+"big": "Πανόραμα Ελβετίας",
+"sub": "Ιντερλάκεν, Λουκέρνη, Τρένο των Άλπεων και Ζυρίχη",
+"slides": [],
+"hero": "Λουκέρνη",
+"clips": [
+[
+null,
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ιντερλάκεν",
+[
+13600044,
+"https://videos.pexels.com/video-files/13600044/13600044-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Τρένο των Άλπεων",
+[
+36041445,
+"https://videos.pexels.com/video-files/36041445/15285130_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29070121,
+"https://videos.pexels.com/video-files/29070121/12564326_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33841183,
+"https://videos.pexels.com/video-files/33841183/14361463_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -2908,6 +4905,78 @@ null,
 ]
 ]
 },
+"27180": {
+"kick": "",
+"big": "Ινδία",
+"sub": "Δελχί, Ταζ Μαχάλ και Τζαϊπούρ",
+"slides": [],
+"hero": "Ταζ Μαχάλ",
+"clips": [
+[
+null,
+[
+16577288,
+"https://videos.pexels.com/video-files/16577288/16577288-uhd_2160_3840_30fps.mp4",
+18,
+"taj-mahal-india-the-white-marble-mausoleum-of-the-mughal-emperor-16577288"
+]
+],
+[
+"Δελχί",
+[
+35974424,
+"https://videos.pexels.com/video-files/35974424/15253808_1080_2320_30fps.mp4",
+10,
+"crowds-at-india-gate-monument-in-delhi-35974424"
+]
+],
+[
+"Τζαϊπούρ",
+[
+19003054,
+"https://videos.pexels.com/video-files/19003054/19003054-uhd_2160_3840_30fps.mp4",
+25,
+"the-hawa-mahal-palace-in-jaipur-india-19003054"
+]
+],
+[
+"Ταζ Μαχάλ",
+[
+30061655,
+"https://videos.pexels.com/video-files/30061655/12894302_1080_1920_60fps.mp4",
+6,
+"tourists-visiting-the-taj-mahal-main-entrance-30061655"
+]
+],
+[
+null,
+[
+35460013,
+"https://videos.pexels.com/video-files/35460013/15023326_2160_3840_30fps.mp4",
+8,
+"exploring-humayun-s-tomb-in-delhi-35460013"
+]
+],
+[
+null,
+[
+27052519,
+"https://videos.pexels.com/video-files/27052519/12058463_2160_3840_30fps.mp4",
+32,
+"the-hawa-mahal-palace-in-jaipur-india-27052519"
+]
+],
+[
+null,
+[
+30061654,
+"https://videos.pexels.com/video-files/30061654/12894298_1080_1920_60fps.mp4",
+6,
+"iconic-taj-mahal-with-visiting-tourists-30061654"
+]
+]
+]
+},
 "24775": {
 "kick": "",
 "big": "Μπαλί και Σιγκαπούρη",
@@ -2968,10 +5037,10 @@ null,
 [
 "Μπαλί",
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -3265,6 +5334,60 @@ null,
 ]
 ]
 },
+"25430": {
+"kick": "",
+"big": "Μεγάλη Κολομβία",
+"sub": "Μπογκοτά, Καρθαγένη και Μεντεγίν",
+"slides": [],
+"hero": "Καρθαγένη",
+"clips": [
+[
+null,
+[
+26591103,
+"https://videos.pexels.com/video-files/26591103/11967519_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπογκοτά",
+[
+27733338,
+"https://videos.pexels.com/video-files/27733338/12214605_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μεντεγίν",
+[
+36255653,
+"https://videos.pexels.com/video-files/36255653/15375186_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καρθαγένη",
+[
+26591105,
+"https://videos.pexels.com/video-files/26591105/11967515_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36793429,
+"https://videos.pexels.com/video-files/36793429/15591581_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "29239": {
 "kick": "",
 "big": "Βιετνάμ",
@@ -3387,6 +5510,78 @@ null,
 ]
 ]
 },
+"26153": {
+"kick": "",
+"big": "Μαρόκο",
+"sub": "Μαρακές, Καζαμπλάνκα, Φεζ και Έρημος Σαχάρα",
+"slides": [],
+"hero": "Μαρακές",
+"clips": [
+[
+null,
+[
+18604916,
+"https://videos.pexels.com/video-files/18604916/18604916-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Καζαμπλάνκα",
+[
+19995246,
+"https://videos.pexels.com/video-files/19995246/19995246-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Φεζ",
+[
+34745806,
+"https://videos.pexels.com/video-files/34745806/14729742_1440_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Έρημος Σαχάρα",
+[
+36216582,
+"https://videos.pexels.com/video-files/36216582/15358132_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μαρακές",
+[
+7912634,
+"https://videos.pexels.com/video-files/7912634/7912634-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39727713,
+"https://videos.pexels.com/video-files/39727713/16940718_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36259621,
+"https://videos.pexels.com/video-files/36259621/15376272_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "22304": {
 "kick": "",
 "big": "Ινδία & Νεπάλ",
@@ -3483,10 +5678,10 @@ null,
 [
 "Ιμαλάια",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -3622,6 +5817,69 @@ null,
 ]
 ]
 },
+"29581": {
+"kick": "Απόκριες & 25η Μαρτίου",
+"big": "Ρώμη",
+"sub": "",
+"slides": [],
+"hero": "Ρώμη",
+"clips": [
+[
+null,
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βατικανό",
+[
+38785989,
+"https://videos.pexels.com/video-files/38785989/16481667_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32175559,
+"https://videos.pexels.com/video-files/32175559/13721006_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36395319,
+"https://videos.pexels.com/video-files/36395319/15434237_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+38405556,
+"https://videos.pexels.com/video-files/38405556/16307830_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "24941": {
 "kick": "",
 "big": "Νεπάλ",
@@ -3673,10 +5931,10 @@ null,
 [
 null,
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -3709,10 +5967,10 @@ null,
 [
 "Ιμαλάια",
 [
-38246025,
-"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+38246027,
+"https://videos.pexels.com/video-files/38246027/16240038_1080_1920_30fps.mp4",
 20,
-"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
+"majestic-himalayan-mountain-timelapse-38246027"
 ]
 ],
 [
@@ -3786,6 +6044,15 @@ null,
 [
 null,
 [
+13424207,
+"https://videos.pexels.com/video-files/13424207/13424207-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Δελχί",
+[
 35974424,
 "https://videos.pexels.com/video-files/35974424/15253808_1080_2320_30fps.mp4",
 10,
@@ -3802,7 +6069,16 @@ null,
 ]
 ],
 [
-"Δελχί",
+"Σεϋχέλλες",
+[
+29486146,
+"https://videos.pexels.com/video-files/29486146/12692071_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
 [
 35460013,
 "https://videos.pexels.com/video-files/35460013/15023326_2160_3840_30fps.mp4",
@@ -3822,10 +6098,136 @@ null,
 [
 null,
 [
-18643963,
-"https://videos.pexels.com/video-files/18643963/18643963-hd_1080_1920_30fps.mp4",
-30,
-"jama-masjid-18643963"
+10231591,
+"https://videos.pexels.com/video-files/10231591/10231591-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"32596": {
+"kick": "",
+"big": "Μπενελούξ",
+"sub": "Ουτρέχτη, Άμστερνταμ, Βρυξέλλες και Μπρυζ",
+"slides": [],
+"hero": "Μπρυζ",
+"clips": [
+[
+null,
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ουτρέχτη",
+[
+40341946,
+"https://videos.pexels.com/video-files/40341946/17234086_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Άμστερνταμ",
+[
+29588227,
+"https://videos.pexels.com/video-files/29588227/12736140_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+37152745,
+"https://videos.pexels.com/video-files/37152745/15739271_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+40341948,
+"https://videos.pexels.com/video-files/40341948/17234074_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+28349554,
+"https://videos.pexels.com/video-files/28349554/12364750_2160_3840_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"23461": {
+"kick": "",
+"big": "Κολομβία",
+"sub": "Μπογκοτά, Μεντεγίν και Καρθαγένη",
+"slides": [],
+"hero": "Καρθαγένη",
+"clips": [
+[
+null,
+[
+26591103,
+"https://videos.pexels.com/video-files/26591103/11967519_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπογκοτά",
+[
+27733338,
+"https://videos.pexels.com/video-files/27733338/12214605_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μεντεγίν",
+[
+36255653,
+"https://videos.pexels.com/video-files/36255653/15375186_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καρθαγένη",
+[
+26591105,
+"https://videos.pexels.com/video-files/26591105/11967515_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36793429,
+"https://videos.pexels.com/video-files/36793429/15591581_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -3943,6 +6345,78 @@ null,
 ]
 ]
 },
+"35222": {
+"kick": "",
+"big": "Χιλή, Βραζιλία & Αργεντινή",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "22242": {
 "kick": "",
 "big": "Φιλιππίνες",
@@ -4047,6 +6521,204 @@ null,
 ]
 ]
 },
+"25026": {
+"kick": "",
+"big": "Παρίσι",
+"sub": "Βερσαλλίες, Λούβρο και Νορμανδία",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βερσαλλίες",
+[
+28721183,
+"https://videos.pexels.com/video-files/28721183/12460443_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Λούβρο",
+[
+26705185,
+"https://videos.pexels.com/video-files/26705185/11989570_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νορμανδία",
+[
+32489929,
+"https://videos.pexels.com/video-files/32489929/13854667_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29720084,
+"https://videos.pexels.com/video-files/29720084/12778685_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29102001,
+"https://videos.pexels.com/video-files/29102001/12572805_2160_3840_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25550": {
+"kick": "",
+"big": "Καρναβάλι του Ρίο",
+"sub": "Ρίο ντε Τζανέιρο, Καταρράκτες Ιγκουασού και Μπουένος Άιρες",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35532040,
+"https://videos.pexels.com/video-files/35532040/15053197_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"33028": {
+"kick": "",
+"big": "Πολωνία",
+"sub": "Βαρσοβία και Κρακοβία",
+"slides": [],
+"hero": "Κρακοβία",
+"clips": [
+[
+null,
+[
+19970994,
+"https://videos.pexels.com/video-files/19970994/19970994-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βαρσοβία",
+[
+31839012,
+"https://videos.pexels.com/video-files/31839012/13564351_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρακοβία",
+[
+36393438,
+"https://videos.pexels.com/video-files/36393438/15433508_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34924499,
+"https://videos.pexels.com/video-files/34924499/14793954_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7317779,
+"https://videos.pexels.com/video-files/7317779/7317779-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+]
+]
+},
 "33691": {
 "kick": "",
 "big": "Μπαλί",
@@ -4098,10 +6770,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -4156,6 +6828,78 @@ null,
 "https://videos.pexels.com/video-files/36012297/15270520_1440_2560_30fps.mp4",
 18,
 "lush-green-rice-terraces-in-bali-aerial-view-36012297"
+]
+]
+]
+},
+"34079": {
+"kick": "",
+"big": "Βραζιλία & Αργεντινή",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -4255,71 +6999,7 @@ null,
 ]
 ],
 "hero": "Παρό, η Φωλιά της Τίγρης",
-"clips": [
-[
-null,
-[
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
-]
-],
-[
-"Δελχί",
-[
-35974424,
-"https://videos.pexels.com/video-files/35974424/15253808_1080_2320_30fps.mp4",
-10,
-"crowds-at-india-gate-monument-in-delhi-35974424"
-]
-],
-[
-"Ντάρτζελινγκ",
-[
-36140631,
-"https://videos.pexels.com/video-files/36140631/15326631_2160_3840_30fps.mp4",
-8,
-"steam-train-arriving-at-a-busy-station-36140631"
-]
-],
-[
-"Ιμαλάια",
-[
-38246025,
-"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
-20,
-"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
-]
-],
-[
-null,
-[
-35460013,
-"https://videos.pexels.com/video-files/35460013/15023326_2160_3840_30fps.mp4",
-8,
-"exploring-humayun-s-tomb-in-delhi-35460013"
-]
-],
-[
-null,
-[
-39203138,
-"https://videos.pexels.com/video-files/39203138/16681017_2160_3840_24fps.mp4",
-14,
-"scenic-mountain-road-with-lush-green-tea-plantations-39203138"
-]
-],
-[
-null,
-[
-38246027,
-"https://videos.pexels.com/video-files/38246027/16240038_1080_1920_30fps.mp4",
-20,
-"majestic-himalayan-mountain-timelapse-38246027"
-]
-]
-]
+"clips": []
 },
 "25308": {
 "kick": "",
@@ -4372,10 +7052,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -4421,15 +7101,6 @@ null,
 "https://videos.pexels.com/video-files/10882942/10882942-hd_1080_1920_30fps.mp4",
 8,
 "white-fluffy-clouds-over-mountains-10882942"
-]
-],
-[
-null,
-[
-39841118,
-"https://videos.pexels.com/video-files/39841118/16996265_1080_1920_30fps.mp4",
-9,
-"scenic-ocean-arch-at-tanah-lot-bali-39841118"
 ]
 ]
 ]
@@ -4492,6 +7163,15 @@ null,
 ]
 ],
 [
+"Πέτρα",
+[
+35225085,
+"https://videos.pexels.com/video-files/35225085/14923757_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
 "Πεκίνο",
 [
 34769579,
@@ -4521,19 +7201,19 @@ null,
 [
 null,
 [
-34769696,
-"https://videos.pexels.com/video-files/34769696/14740976_1080_1920_60fps.mp4",
-17,
-"modern-architecture-in-beijing-skyline-34769696"
+32201660,
+"https://videos.pexels.com/video-files/32201660/13733632_2160_3840_30fps.mp4",
+0,
+""
 ]
 ],
 [
 null,
 [
-36546365,
-"https://videos.pexels.com/video-files/36546365/15496673_2160_3840_30fps.mp4",
-12,
-"vibrant-night-view-of-shanghai-skyline-36546365"
+34769696,
+"https://videos.pexels.com/video-files/34769696/14740976_1080_1920_60fps.mp4",
+17,
+"modern-architecture-in-beijing-skyline-34769696"
 ]
 ]
 ]
@@ -4860,19 +7540,19 @@ null,
 [
 "Ιμαλάια",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
 "Ποκάρα",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+39458357,
+"https://videos.pexels.com/video-files/39458357/16805901_2160_3840_60fps.mp4",
+30,
+"tranquil-boats-moored-on-serene-lake-in-nepal-39458357"
 ]
 ],
 [
@@ -4882,6 +7562,78 @@ null,
 "https://videos.pexels.com/video-files/36059788/15292592_2160_3840_30fps.mp4",
 22,
 "swayambhunath-stupa-in-kathmandu-nepal-36059788"
+]
+]
+]
+},
+"24866": {
+"kick": "",
+"big": "Δυτικές ΗΠΑ",
+"sub": "Λας Βέγκας, Λος Άντζελες και Σαν Φρανσίσκο",
+"slides": [],
+"hero": "Σαν Φρανσίσκο",
+"clips": [
+[
+null,
+[
+3062959,
+"https://videos.pexels.com/video-files/3062959/3062959-hd_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+"Λας Βέγκας",
+[
+16925892,
+"https://videos.pexels.com/video-files/16925892/16925892-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λος Άντζελες",
+[
+38075469,
+"https://videos.pexels.com/video-files/38075469/16164184_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Σαν Φρανσίσκο",
+[
+15810980,
+"https://videos.pexels.com/video-files/15810980/15810980-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+20155101,
+"https://videos.pexels.com/video-files/20155101/20155101-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+30846612,
+"https://videos.pexels.com/video-files/30846612/13191603_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33421810,
+"https://videos.pexels.com/video-files/33421810/14225285_1080_1920_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -4937,10 +7689,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -5000,10 +7752,10 @@ null,
 [
 null,
 [
-11856437,
-"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
-15,
-"aerial-view-of-a-cliffed-coast-in-bali-11856437"
+28051431,
+"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
+21,
+"bali-swing-28051431"
 ]
 ]
 ]
@@ -5015,6 +7767,14 @@ null,
 "slides": [
 [
 null,
+[
+32890122,
+3024,
+4185
+]
+],
+[
+"Κουάλα Λουμπούρ",
 [
 15055111,
 3944,
@@ -5030,14 +7790,6 @@ null,
 ]
 ],
 [
-"Κάμερον Χάιλαντς",
-[
-32890122,
-3024,
-4185
-]
-],
-[
 "Μάλακα",
 [
 28175654,
@@ -5046,18 +7798,27 @@ null,
 ]
 ],
 [
-"Κουάλα Λουμπούρ",
+"Κάμερον Χάιλαντς",
 [
-31360768,
-3371,
-5991
+32115684,
+2213,
+3000
 ]
 ]
 ],
-"hero": "Κουάλα Λουμπούρ",
+"hero": "Κάμερον Χάιλαντς",
 "clips": [
 [
 null,
+[
+39060833,
+"https://videos.pexels.com/video-files/39060833/16621889_2160_3840_60fps.mp4",
+20,
+"scenic-bus-journey-through-lush-tea-plantation-39060833"
+]
+],
+[
+"Κουάλα Λουμπούρ",
 [
 10963091,
 "https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
@@ -5075,15 +7836,6 @@ null,
 ]
 ],
 [
-"Κάμερον Χάιλαντς",
-[
-39060833,
-"https://videos.pexels.com/video-files/39060833/16621889_2160_3840_60fps.mp4",
-20,
-"scenic-bus-journey-through-lush-tea-plantation-39060833"
-]
-],
-[
 "Μάλακα",
 [
 32187860,
@@ -5093,16 +7845,7 @@ null,
 ]
 ],
 [
-"Κουάλα Λουμπούρ",
-[
-37248617,
-"https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
-31,
-"aerial-view-of-kuala-lumpur-cityscape-37248617"
-]
-],
-[
-null,
+"Κάμερον Χάιλαντς",
 [
 39156883,
 "https://videos.pexels.com/video-files/39156883/16662623_2160_3840_60fps.mp4",
@@ -5113,10 +7856,91 @@ null,
 [
 null,
 [
+37248617,
+"https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
+31,
+"aerial-view-of-kuala-lumpur-cityscape-37248617"
+]
+],
+[
+null,
+[
 39550039,
 "https://videos.pexels.com/video-files/39550039/16853330_1080_1920_30fps.mp4",
 44,
 "scenic-boat-ride-along-colorful-riverside-houses-39550039"
+]
+]
+]
+},
+"32792": {
+"kick": "Αγίου Βαλεντίνου",
+"big": "Παρίσι",
+"sub": "Λούβρο και Βερσαλλίες",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λούβρο",
+[
+26705185,
+"https://videos.pexels.com/video-files/26705185/11989570_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βερσαλλίες",
+[
+28721183,
+"https://videos.pexels.com/video-files/28721183/12460443_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29102001,
+"https://videos.pexels.com/video-files/29102001/12572805_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29720084,
+"https://videos.pexels.com/video-files/29720084/12778685_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -5172,19 +7996,19 @@ null,
 [
 null,
 [
-10963091,
-"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
-12,
-"illuminated-petronas-towers-in-kuala-lumpur-10963091"
-]
-],
-[
-"Σπήλαια Μπατού",
-[
 20119060,
 "https://videos.pexels.com/video-files/20119060/20119060-uhd_2160_3840_30fps.mp4",
 12,
 "people-walking-up-stairs-in-a-colorful-building-20119060"
+]
+],
+[
+"Κουάλα Λουμπούρ",
+[
+10963091,
+"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
+12,
+"illuminated-petronas-towers-in-kuala-lumpur-10963091"
 ]
 ],
 [
@@ -5197,7 +8021,7 @@ null,
 ]
 ],
 [
-"Κουάλα Λουμπούρ",
+null,
 [
 37248617,
 "https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
@@ -5228,18 +8052,10 @@ null,
 "24786": {
 "kick": "",
 "big": "Λάος",
-"sub": "Μπανγκόκ, Βιεντιάν, Λουάνγκ Πραμπάνγκ, Καταρράκτες Κουάνγκ Σι και Δέλτα του Μεκόνγκ",
+"sub": "Μπανγκόκ, Βιεντιάν, Λουάνγκ Πραμπάνγκ και Καταρράκτες Κουάνγκ Σι",
 "slides": [
 [
 null,
-[
-17616398,
-4000,
-6000
-]
-],
-[
-"Μπανγκόκ",
 [
 11104827,
 3391,
@@ -5255,6 +8071,14 @@ null,
 ]
 ],
 [
+"Λουάνγκ Πραμπάνγκ",
+[
+17616398,
+4000,
+6000
+]
+],
+[
 "Καταρράκτες Κουάνγκ Σι",
 [
 17653318,
@@ -5263,71 +8087,16 @@ null,
 ]
 ],
 [
-"Δέλτα του Μεκόνγκ",
-[
-31344203,
-2954,
-3693
-]
-]
-],
-"hero": "Λουάνγκ Πραμπάνγκ",
-"clips": [
-[
-null,
-[
-29635659,
-"https://videos.pexels.com/video-files/29635659/12751204_2160_3840_60fps.mp4",
-30,
-"aerial-view-of-bangkok-s-skyline-29635659"
-]
-],
-[
-"Βιεντιάν",
-[
-37848561,
-"https://videos.pexels.com/video-files/37848561/16055384_1080_1920_30fps.mp4",
-41,
-"motorcyclists-ride-near-patuxai-monument-in-vientiane-37848561"
-]
-],
-[
-"Καταρράκτες Κουάνγκ Σι",
-[
-38958527,
-"https://videos.pexels.com/video-files/38958527/16572529_1440_2562_30fps.mp4",
-8,
-"serene-waterfall-in-lush-tropical-forest-38958527"
-]
-],
-[
-"Δέλτα του Μεκόνγκ",
-[
-27969410,
-"https://videos.pexels.com/video-files/27969410/12276209_1080_1920_30fps.mp4",
-9,
-"a-boat-is-traveling-through-a-flooded-area-27969410"
-]
-],
-[
 "Μπανγκόκ",
 [
-29529916,
-"https://videos.pexels.com/video-files/29529916/12711296_2160_3840_30fps.mp4",
-60,
-"busy-bangkok-intersection-with-skyscrapers-29529916"
+28984865,
+3667,
+5500
+]
 ]
 ],
-[
-null,
-[
-39062440,
-"https://videos.pexels.com/video-files/39062440/16623259_2160_3840_60fps.mp4",
-18,
-"aerial-river-scene-at-twilight-39062440"
-]
-]
-]
+"hero": "Μπανγκόκ",
+"clips": []
 },
 "25302": {
 "kick": "",
@@ -5493,10 +8262,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -5677,6 +8446,240 @@ null,
 ]
 ]
 },
+"24830": {
+"kick": "",
+"big": "Βιέννη & Πράγα",
+"sub": "Βιέννη, Πράγα και Κάρλοβι Βάρι",
+"slides": [],
+"hero": "Βιέννη",
+"clips": [
+[
+null,
+[
+35370424,
+"https://videos.pexels.com/video-files/35370424/14986435_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Πράγα",
+[
+37748011,
+"https://videos.pexels.com/video-files/37748011/16011734_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κάρλοβι Βάρι",
+[
+32909780,
+"https://videos.pexels.com/video-files/32909780/14025976_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βιέννη",
+[
+31170694,
+"https://videos.pexels.com/video-files/31170694/13316198_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+20181655,
+"https://videos.pexels.com/video-files/20181655/20181655-hd_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34141960,
+"https://videos.pexels.com/video-files/34141960/14475998_1080_1920_24fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+17533276,
+"https://videos.pexels.com/video-files/17533276/17533276-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"28692": {
+"kick": "",
+"big": "Ντουμπάι",
+"sub": "",
+"slides": [],
+"hero": "Ντουμπάι",
+"clips": [
+[
+null,
+[
+31257755,
+"https://videos.pexels.com/video-files/31257755/13348956_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Άμπου Ντάμπι",
+[
+31541334,
+"https://videos.pexels.com/video-files/31541334/13442737_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ντουμπάι",
+[
+35486126,
+"https://videos.pexels.com/video-files/35486126/15033219_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29114919,
+"https://videos.pexels.com/video-files/29114919/12577895_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35696627,
+"https://videos.pexels.com/video-files/35696627/15128778_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24931": {
+"kick": "",
+"big": "Κολομβία",
+"sub": "Μπογκοτά, Καρθαγένη και Μεντεγίν",
+"slides": [],
+"hero": "Καρθαγένη",
+"clips": [
+[
+null,
+[
+26591103,
+"https://videos.pexels.com/video-files/26591103/11967519_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπογκοτά",
+[
+27733338,
+"https://videos.pexels.com/video-files/27733338/12214605_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μεντεγίν",
+[
+36255653,
+"https://videos.pexels.com/video-files/36255653/15375186_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καρθαγένη",
+[
+26591105,
+"https://videos.pexels.com/video-files/26591105/11967515_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36793429,
+"https://videos.pexels.com/video-files/36793429/15591581_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24738": {
+"kick": "",
+"big": "Πολωνία",
+"sub": "Βαρσοβία και Κρακοβία",
+"slides": [],
+"hero": "Κρακοβία",
+"clips": [
+[
+null,
+[
+19970994,
+"https://videos.pexels.com/video-files/19970994/19970994-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βαρσοβία",
+[
+31839012,
+"https://videos.pexels.com/video-files/31839012/13564351_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρακοβία",
+[
+36393438,
+"https://videos.pexels.com/video-files/36393438/15433508_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34924499,
+"https://videos.pexels.com/video-files/34924499/14793954_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7317779,
+"https://videos.pexels.com/video-files/7317779/7317779-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+]
+]
+},
 "28599": {
 "kick": "",
 "big": "Κίνα & Χονγκ Κονγκ",
@@ -5786,6 +8789,420 @@ null,
 "https://videos.pexels.com/video-files/34769579/14740855_1080_1920_60fps.mp4",
 15,
 "iconic-architecture-in-beijing-s-skyline-34769579"
+]
+]
+]
+},
+"29243": {
+"kick": "",
+"big": "Νίκαια",
+"sub": "Μονακό και Μιλάνο",
+"slides": [],
+"hero": "Νίκαια",
+"clips": [
+[
+null,
+[
+39416053,
+"https://videos.pexels.com/video-files/39416053/16782865_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μονακό",
+[
+27808318,
+"https://videos.pexels.com/video-files/27808318/12229236_2160_3840_59fps.mp4",
+0,
+""
+]
+],
+[
+"Μιλάνο",
+[
+29748704,
+"https://videos.pexels.com/video-files/29748704/12786815_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+"Νίκαια",
+[
+39200565,
+"https://videos.pexels.com/video-files/39200565/16680086_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31873238,
+"https://videos.pexels.com/video-files/31873238/13576935_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36210182,
+"https://videos.pexels.com/video-files/36210182/15355243_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39788659,
+"https://videos.pexels.com/video-files/39788659/16967224_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24850": {
+"kick": "",
+"big": "Πανόραμα Ελβετίας",
+"sub": "Ζυρίχη, Λουκέρνη, Ιντερλάκεν και Τρένο των Άλπεων",
+"slides": [],
+"hero": "Λουκέρνη",
+"clips": [
+[
+null,
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ιντερλάκεν",
+[
+13600044,
+"https://videos.pexels.com/video-files/13600044/13600044-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Τρένο των Άλπεων",
+[
+36041445,
+"https://videos.pexels.com/video-files/36041445/15285130_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29223604,
+"https://videos.pexels.com/video-files/29223604/12613912_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29070121,
+"https://videos.pexels.com/video-files/29070121/12564326_1080_1920_60fps.mp4",
+0,
+""
+]
+]
+]
+},
+"24978": {
+"kick": "",
+"big": "Βραζιλία & Αργεντινή",
+"sub": "Ρίο ντε Τζανέιρο, Καταρράκτες Ιγκουασού και Μπουένος Άιρες",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35532040,
+"https://videos.pexels.com/video-files/35532040/15053197_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25323": {
+"kick": "",
+"big": "Ελβετία",
+"sub": "Ζυρίχη, Λουκέρνη, Τρένο των Άλπεων και Ιντερλάκεν",
+"slides": [],
+"hero": "Λουκέρνη",
+"clips": [
+[
+null,
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Τρένο των Άλπεων",
+[
+36041445,
+"https://videos.pexels.com/video-files/36041445/15285130_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Ιντερλάκεν",
+[
+13600044,
+"https://videos.pexels.com/video-files/13600044/13600044-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29223604,
+"https://videos.pexels.com/video-files/29223604/12613912_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33841183,
+"https://videos.pexels.com/video-files/33841183/14361463_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"28689": {
+"kick": "Απόκριες",
+"big": "Άμστερνταμ",
+"sub": "",
+"slides": [],
+"hero": "Άμστερνταμ",
+"clips": [
+[
+null,
+[
+29588227,
+"https://videos.pexels.com/video-files/29588227/12736140_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ουτρέχτη",
+[
+40341946,
+"https://videos.pexels.com/video-files/40341946/17234086_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Άμστερνταμ",
+[
+28349554,
+"https://videos.pexels.com/video-files/28349554/12364750_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+40341948,
+"https://videos.pexels.com/video-files/40341948/17234074_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+40261957,
+"https://videos.pexels.com/video-files/40261957/17196530_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"30057": {
+"kick": "Απόκριες & 25η Μαρτίου",
+"big": "Ζυρίχη",
+"sub": "Λουκέρνη και Τρένο των Άλπεων",
+"slides": [],
+"hero": "Λουκέρνη",
+"clips": [
+[
+null,
+[
+37983675,
+"https://videos.pexels.com/video-files/37983675/16118185_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ζυρίχη",
+[
+30961528,
+"https://videos.pexels.com/video-files/30961528/13236408_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Τρένο των Άλπεων",
+[
+36041445,
+"https://videos.pexels.com/video-files/36041445/15285130_2160_3840_24fps.mp4",
+0,
+""
+]
+],
+[
+"Λουκέρνη",
+[
+37776095,
+"https://videos.pexels.com/video-files/37776095/16022883_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29223604,
+"https://videos.pexels.com/video-files/29223604/12613912_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33841183,
+"https://videos.pexels.com/video-files/33841183/14361463_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37983692,
+"https://videos.pexels.com/video-files/37983692/16118220_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -5912,6 +9329,78 @@ null,
 ]
 ]
 },
+"25013": {
+"kick": "",
+"big": "Μεγάλη Βραζιλία",
+"sub": "Καταρράκτες Ιγκουασού, Αμαζόνιος και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Αμαζόνιος",
+[
+35527397,
+"https://videos.pexels.com/video-files/35527397/15050755_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35527402,
+"https://videos.pexels.com/video-files/35527402/15050732_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35532040,
+"https://videos.pexels.com/video-files/35532040/15053197_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "24906": {
 "kick": "",
 "big": "Φιλιππίνες",
@@ -6013,14 +9502,113 @@ null,
 14,
 "tropical-island-boat-tour-with-scenic-views-36306625"
 ]
+]
+]
+},
+"23458": {
+"kick": "",
+"big": "Ανταρκτική",
+"sub": "",
+"slides": [],
+"hero": "Ανταρκτική",
+"clips": [
+[
+null,
+[
+41071113,
+"https://videos.pexels.com/video-files/41071113/17579068_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ανταρκτική",
+[
+32344064,
+"https://videos.pexels.com/video-files/32344064/13798641_1080_1920_30fps.mp4",
+0,
+""
+]
 ],
 [
 null,
 [
-36306625,
-"https://videos.pexels.com/video-files/36306625/15396931_1080_1920_30fps.mp4",
-14,
-"tropical-island-boat-tour-with-scenic-views-36306625"
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25555": {
+"kick": "",
+"big": "Ταϊλάνδη",
+"sub": "Μπανγκόκ και Πουκέτ",
+"slides": [],
+"hero": "Πουκέτ",
+"clips": [
+[
+null,
+[
+31874294,
+"https://videos.pexels.com/video-files/31874294/13577385_1080_1920_30fps.mp4",
+15,
+"stunning-sandy-beach-aerial-view-31874294"
+]
+],
+[
+"Μπανγκόκ",
+[
+29635659,
+"https://videos.pexels.com/video-files/29635659/12751204_2160_3840_60fps.mp4",
+30,
+"aerial-view-of-bangkok-s-skyline-29635659"
+]
+],
+[
+"Πουκέτ",
+[
+36407299,
+"https://videos.pexels.com/video-files/36407299/15438494_2160_3840_30fps.mp4",
+17,
+"tropical-beach-day-with-clear-waters-36407299"
+]
+],
+[
+null,
+[
+29529916,
+"https://videos.pexels.com/video-files/29529916/12711296_2160_3840_30fps.mp4",
+60,
+"busy-bangkok-intersection-with-skyscrapers-29529916"
+]
+],
+[
+null,
+[
+31273734,
+"https://videos.pexels.com/video-files/31273734/13356660_1080_1920_60fps.mp4",
+26,
+"sunny-beach-day-with-kayaking-and-swimming-31273734"
 ]
 ]
 ]
@@ -6247,10 +9835,10 @@ null,
 [
 "Μπαλί",
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -6296,6 +9884,78 @@ null,
 "https://videos.pexels.com/video-files/36012297/15270520_1440_2560_30fps.mp4",
 18,
 "lush-green-rice-terraces-in-bali-aerial-view-36012297"
+]
+]
+]
+},
+"25058": {
+"kick": "",
+"big": "Ιταλία",
+"sub": "Ρώμη, Φλωρεντία, Τοσκάνη, Τσίνκουε Τέρρε και Πορτοφίνο",
+"slides": [],
+"hero": "Φλωρεντία",
+"clips": [
+[
+null,
+[
+38405589,
+"https://videos.pexels.com/video-files/38405589/16308101_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Τοσκάνη",
+[
+31569999,
+"https://videos.pexels.com/video-files/31569999/13454243_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Τσίνκουε Τέρρε",
+[
+33976708,
+"https://videos.pexels.com/video-files/33976708/14414693_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Πορτοφίνο",
+[
+34025450,
+"https://videos.pexels.com/video-files/34025450/14431520_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Φλωρεντία",
+[
+38405593,
+"https://videos.pexels.com/video-files/38405593/16308077_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -6387,10 +10047,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -6522,6 +10182,78 @@ null,
 "https://videos.pexels.com/video-files/30061654/12894298_1080_1920_60fps.mp4",
 6,
 "iconic-taj-mahal-with-visiting-tourists-30061654"
+]
+]
+]
+},
+"30706": {
+"kick": "",
+"big": "Μαρόκο",
+"sub": "Μαρακές, Έρημος Σαχάρα, Φεζ και Καζαμπλάνκα",
+"slides": [],
+"hero": "Μαρακές",
+"clips": [
+[
+null,
+[
+18604916,
+"https://videos.pexels.com/video-files/18604916/18604916-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+"Έρημος Σαχάρα",
+[
+36216582,
+"https://videos.pexels.com/video-files/36216582/15358132_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Φεζ",
+[
+34745806,
+"https://videos.pexels.com/video-files/34745806/14729742_1440_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καζαμπλάνκα",
+[
+19995246,
+"https://videos.pexels.com/video-files/19995246/19995246-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μαρακές",
+[
+7912634,
+"https://videos.pexels.com/video-files/7912634/7912634-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36259621,
+"https://videos.pexels.com/video-files/36259621/15376272_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39727713,
+"https://videos.pexels.com/video-files/39727713/16940718_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -6735,10 +10467,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -6757,6 +10489,78 @@ null,
 "https://videos.pexels.com/video-files/31358754/13381951_1080_1920_60fps.mp4",
 7,
 "serene-view-of-iconic-torii-gate-in-japan-31358754"
+]
+]
+]
+},
+"32793": {
+"kick": "",
+"big": "Μπενελούξ",
+"sub": "Βρυξέλλες, Γάνδη, Μπρυζ, Λουξεμβούργο και Άμστερνταμ",
+"slides": [],
+"hero": "Λουξεμβούργο",
+"clips": [
+[
+null,
+[
+38278146,
+"https://videos.pexels.com/video-files/38278146/16253209_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βρυξέλλες",
+[
+19239939,
+"https://videos.pexels.com/video-files/19239939/19239939-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Γάνδη",
+[
+33587991,
+"https://videos.pexels.com/video-files/33587991/14277615_1440_2560_24fps.mp4",
+0,
+""
+]
+],
+[
+"Μπρυζ",
+[
+19040970,
+"https://videos.pexels.com/video-files/19040970/19040970-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Άμστερνταμ",
+[
+29588227,
+"https://videos.pexels.com/video-files/29588227/12736140_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Λουξεμβούργο",
+[
+37620200,
+"https://videos.pexels.com/video-files/37620200/15946082_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+37620187,
+"https://videos.pexels.com/video-files/37620187/15945838_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -7056,10 +10860,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -7178,10 +10982,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -7240,10 +11044,145 @@ null,
 ]
 ]
 },
+"30641": {
+"kick": "",
+"big": "Βιετνάμ",
+"sub": "Σαϊγκόν και Ανόι",
+"slides": [],
+"hero": "Ανόι",
+"clips": [
+[
+null,
+[
+34549875,
+"https://videos.pexels.com/video-files/34549875/14639083_1080_1920_30fps.mp4",
+12,
+"bustling-hanoi-train-street-at-dusk-34549875"
+]
+],
+[
+"Σαϊγκόν",
+[
+38574697,
+"https://videos.pexels.com/video-files/38574697/16383794_1080_1920_60fps.mp4",
+10,
+"ben-thanh-market-in-ho-chi-minh-city-38574697"
+]
+],
+[
+"Ανόι",
+[
+40919573,
+"https://videos.pexels.com/video-files/40919573/17495531_2160_3840_60fps.mp4",
+8,
+"bustling-hanoi-street-with-cathedral-view-40919573"
+]
+],
+[
+null,
+[
+39815202,
+"https://videos.pexels.com/video-files/39815202/16983352_1080_1920_30fps.mp4",
+12,
+"ho-chi-minh-city-hall-and-statue-scenic-view-39815202"
+]
+],
+[
+null,
+[
+34081853,
+"https://videos.pexels.com/video-files/34081853/14455461_1080_1920_60fps.mp4",
+12,
+"vibrant-street-with-red-lanterns-in-hanoi-34081853"
+]
+],
+[
+null,
+[
+39780091,
+"https://videos.pexels.com/video-files/39780091/16964179_1080_1920_30fps.mp4",
+9,
+"bitexco-financial-tower-in-saigon-skyline-39780091"
+]
+]
+]
+},
+"24863": {
+"kick": "",
+"big": "Τοσκάνη",
+"sub": "Ρώμη, Φλωρεντία, Τσίνκουε Τέρρε και Πορτοφίνο",
+"slides": [],
+"hero": "Τσίνκουε Τέρρε",
+"clips": [
+[
+null,
+[
+33976708,
+"https://videos.pexels.com/video-files/33976708/14414693_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Φλωρεντία",
+[
+38405589,
+"https://videos.pexels.com/video-files/38405589/16308101_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Τοσκάνη",
+[
+31569999,
+"https://videos.pexels.com/video-files/31569999/13454243_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Πορτοφίνο",
+[
+34025450,
+"https://videos.pexels.com/video-files/34025450/14431520_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Τσίνκουε Τέρρε",
+[
+33987506,
+"https://videos.pexels.com/video-files/33987506/14418593_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+]
+]
+},
 "29565": {
 "kick": "",
 "big": "Βιετνάμ & Καμπότζη",
-"sub": "Ανόι, Κόλπος Χαλόνγκ, Σάπα, Δέλτα του Μεκόνγκ και Άνγκορ Βατ",
+"sub": "Ανόι, Κόλπος Χαλόνγκ, Νιν Μπιν, Σάπα και Άνγκορ Βατ",
 "slides": [
 [
 null,
@@ -7262,19 +11201,19 @@ null,
 ]
 ],
 [
+"Νιν Μπιν",
+[
+19578152,
+3264,
+4896
+]
+],
+[
 "Σάπα",
 [
 37724187,
 3376,
 6000
-]
-],
-[
-"Δέλτα του Μεκόνγκ",
-[
-31344203,
-2954,
-3693
 ]
 ],
 [
@@ -7334,12 +11273,12 @@ null,
 ]
 ],
 [
-"Δέλτα του Μεκόνγκ",
+"Πεκίνο",
 [
-27969410,
-"https://videos.pexels.com/video-files/27969410/12276209_1080_1920_30fps.mp4",
-9,
-"a-boat-is-traveling-through-a-flooded-area-27969410"
+34769579,
+"https://videos.pexels.com/video-files/34769579/14740855_1080_1920_60fps.mp4",
+15,
+"iconic-architecture-in-beijing-s-skyline-34769579"
 ]
 ],
 [
@@ -7413,10 +11352,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -7788,10 +11727,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -7810,6 +11749,69 @@ null,
 "https://videos.pexels.com/video-files/41366564/17739322_2160_3840_30fps.mp4",
 32,
 "scenic-night-view-of-tokyo-cityscape-41366564"
+]
+]
+]
+},
+"34622": {
+"kick": "",
+"big": "Ρώμη",
+"sub": "",
+"slides": [],
+"hero": "Ρώμη",
+"clips": [
+[
+null,
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βατικανό",
+[
+38785989,
+"https://videos.pexels.com/video-files/38785989/16481667_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32175559,
+"https://videos.pexels.com/video-files/32175559/13721006_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36395319,
+"https://videos.pexels.com/video-files/36395319/15434237_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+38405556,
+"https://videos.pexels.com/video-files/38405556/16307830_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -7901,10 +11903,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -8249,10 +12251,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -8326,6 +12328,15 @@ null,
 [
 null,
 [
+39312225,
+"https://videos.pexels.com/video-files/39312225/16727699_2160_3840_30fps.mp4",
+19,
+"scenic-view-of-the-great-wall-of-china-39312225"
+]
+],
+[
+"Πεκίνο",
+[
 34769579,
 "https://videos.pexels.com/video-files/34769579/14740855_1080_1920_60fps.mp4",
 15,
@@ -8333,12 +12344,12 @@ null,
 ]
 ],
 [
-"Σινικό Τείχος",
+"Πέτρα",
 [
-39312225,
-"https://videos.pexels.com/video-files/39312225/16727699_2160_3840_30fps.mp4",
-19,
-"scenic-view-of-the-great-wall-of-china-39312225"
+35225085,
+"https://videos.pexels.com/video-files/35225085/14923757_2160_3840_30fps.mp4",
+0,
+""
 ]
 ],
 [
@@ -8351,7 +12362,7 @@ null,
 ]
 ],
 [
-"Πεκίνο",
+null,
 [
 34769696,
 "https://videos.pexels.com/video-files/34769696/14740976_1080_1920_60fps.mp4",
@@ -8362,19 +12373,19 @@ null,
 [
 null,
 [
-35293394,
-"https://videos.pexels.com/video-files/35293394/14953436_1440_2560_30fps.mp4",
-18,
-"shanghai-skyline-at-twilight-35293394"
+32201660,
+"https://videos.pexels.com/video-files/32201660/13733632_2160_3840_30fps.mp4",
+0,
+""
 ]
 ],
 [
 null,
 [
-36546365,
-"https://videos.pexels.com/video-files/36546365/15496673_2160_3840_30fps.mp4",
-12,
-"vibrant-night-view-of-shanghai-skyline-36546365"
+35293394,
+"https://videos.pexels.com/video-files/35293394/14953436_1440_2560_30fps.mp4",
+18,
+"shanghai-skyline-at-twilight-35293394"
 ]
 ]
 ]
@@ -8692,10 +12703,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -8714,6 +12725,78 @@ null,
 "https://videos.pexels.com/video-files/41366564/17739322_2160_3840_30fps.mp4",
 32,
 "scenic-night-view-of-tokyo-cityscape-41366564"
+]
+]
+]
+},
+"27360": {
+"kick": "Πάσχα",
+"big": "Αργεντινή & Βραζιλία",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Καταρράκτες Ιγκουασού",
+"clips": [
+[
+null,
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35532040,
+"https://videos.pexels.com/video-files/35532040/15053197_1080_1920_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -8769,19 +12852,19 @@ null,
 [
 null,
 [
-10963091,
-"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
-12,
-"illuminated-petronas-towers-in-kuala-lumpur-10963091"
-]
-],
-[
-"Σπήλαια Μπατού",
-[
 20119060,
 "https://videos.pexels.com/video-files/20119060/20119060-uhd_2160_3840_30fps.mp4",
 12,
 "people-walking-up-stairs-in-a-colorful-building-20119060"
+]
+],
+[
+"Κουάλα Λουμπούρ",
+[
+10963091,
+"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
+12,
+"illuminated-petronas-towers-in-kuala-lumpur-10963091"
 ]
 ],
 [
@@ -8794,7 +12877,7 @@ null,
 ]
 ],
 [
-"Κουάλα Λουμπούρ",
+null,
 [
 37248617,
 "https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
@@ -8873,19 +12956,19 @@ null,
 [
 null,
 [
-10963091,
-"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
-12,
-"illuminated-petronas-towers-in-kuala-lumpur-10963091"
-]
-],
-[
-"Σπήλαια Μπατού",
-[
 20119060,
 "https://videos.pexels.com/video-files/20119060/20119060-uhd_2160_3840_30fps.mp4",
 12,
 "people-walking-up-stairs-in-a-colorful-building-20119060"
+]
+],
+[
+"Κουάλα Λουμπούρ",
+[
+10963091,
+"https://videos.pexels.com/video-files/10963091/10963091-hd_1080_1920_30fps.mp4",
+12,
+"illuminated-petronas-towers-in-kuala-lumpur-10963091"
 ]
 ],
 [
@@ -8898,7 +12981,7 @@ null,
 ]
 ],
 [
-"Κουάλα Λουμπούρ",
+null,
 [
 37248617,
 "https://videos.pexels.com/video-files/37248617/15779548_1080_1920_30fps.mp4",
@@ -8986,10 +13069,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -9031,10 +13114,64 @@ null,
 [
 null,
 [
-39438148,
-"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
-8,
-"vibrant-evening-at-dotonbori-canal-osaka-39438148"
+37606282,
+"https://videos.pexels.com/video-files/37606282/15939356_2160_3840_30fps.mp4",
+74,
+"explore-osaka-s-shinsekai-with-tsutenkaku-tower-37606282"
+]
+]
+]
+},
+"25063": {
+"kick": "",
+"big": "Κολομβία",
+"sub": "Μπογκοτά, Μεντεγίν και Καρθαγένη",
+"slides": [],
+"hero": "Καρθαγένη",
+"clips": [
+[
+null,
+[
+26591103,
+"https://videos.pexels.com/video-files/26591103/11967519_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπογκοτά",
+[
+27733338,
+"https://videos.pexels.com/video-files/27733338/12214605_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μεντεγίν",
+[
+36255653,
+"https://videos.pexels.com/video-files/36255653/15375186_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καρθαγένη",
+[
+26591105,
+"https://videos.pexels.com/video-files/26591105/11967515_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36793429,
+"https://videos.pexels.com/video-files/36793429/15591581_2160_3840_30fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -9152,6 +13289,60 @@ null,
 ]
 ]
 },
+"35297": {
+"kick": "",
+"big": "Η μαγική Πολωνία",
+"sub": "Βαρσοβία και Κρακοβία",
+"slides": [],
+"hero": "Κρακοβία",
+"clips": [
+[
+null,
+[
+19970994,
+"https://videos.pexels.com/video-files/19970994/19970994-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βαρσοβία",
+[
+31839012,
+"https://videos.pexels.com/video-files/31839012/13564351_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+"Κρακοβία",
+[
+36393438,
+"https://videos.pexels.com/video-files/36393438/15433508_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34924499,
+"https://videos.pexels.com/video-files/34924499/14793954_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+7317779,
+"https://videos.pexels.com/video-files/7317779/7317779-uhd_2160_3840_25fps.mp4",
+0,
+""
+]
+]
+]
+},
 "27447": {
 "kick": "Πάσχα",
 "big": "Μπαλί",
@@ -9203,10 +13394,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -9744,6 +13935,78 @@ null,
 ]
 ]
 },
+"35272": {
+"kick": "Πάσχα",
+"big": "Βραζιλία & Αργεντινή",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
 "32553": {
 "kick": "",
 "big": "Μπαλί",
@@ -9795,10 +14058,10 @@ null,
 [
 null,
 [
-28051431,
-"https://videos.pexels.com/video-files/28051431/12291567_2160_3840_24fps.mp4",
-21,
-"bali-swing-28051431"
+11856437,
+"https://videos.pexels.com/video-files/11856437/11856437-hd_1080_1920_24fps.mp4",
+15,
+"aerial-view-of-a-cliffed-coast-in-bali-11856437"
 ]
 ],
 [
@@ -9853,6 +14116,339 @@ null,
 "https://videos.pexels.com/video-files/41327644/17715053_2160_3840_25fps.mp4",
 6,
 "breathtaking-view-of-uluwatu-cliffside-ocean-41327644"
+]
+]
+]
+},
+"24718": {
+"kick": "",
+"big": "Κυανή Ακτή",
+"sub": "Νίκαια, Μονακό και Μασσαλία",
+"slides": [],
+"hero": "Νίκαια",
+"clips": [
+[
+null,
+[
+39416053,
+"https://videos.pexels.com/video-files/39416053/16782865_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μονακό",
+[
+27808318,
+"https://videos.pexels.com/video-files/27808318/12229236_2160_3840_59fps.mp4",
+0,
+""
+]
+],
+[
+"Μασσαλία",
+[
+34298149,
+"https://videos.pexels.com/video-files/34298149/14530663_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νίκαια",
+[
+39200565,
+"https://videos.pexels.com/video-files/39200565/16680086_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31873238,
+"https://videos.pexels.com/video-files/31873238/13576935_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34326414,
+"https://videos.pexels.com/video-files/34326414/14542377_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39788659,
+"https://videos.pexels.com/video-files/39788659/16967224_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"34662": {
+"kick": "Πάσχα",
+"big": "Λονδίνο",
+"sub": "Κάστρο του Γουίνδσορ και Οξφόρδη",
+"slides": [],
+"hero": "Λονδίνο",
+"clips": [
+[
+null,
+[
+29808462,
+"https://videos.pexels.com/video-files/29808462/12805762_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+"Κάστρο του Γουίνδσορ",
+[
+34310166,
+"https://videos.pexels.com/video-files/34310166/14535133_1080_1920_25fps.mp4",
+0,
+""
+]
+],
+[
+"Οξφόρδη",
+[
+35565514,
+"https://videos.pexels.com/video-files/35565514/15069650_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Λονδίνο",
+[
+41458627,
+"https://videos.pexels.com/video-files/41458627/17776241_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36323346,
+"https://videos.pexels.com/video-files/36323346/15404462_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35565515,
+"https://videos.pexels.com/video-files/35565515/15069660_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36323345,
+"https://videos.pexels.com/video-files/36323345/15404454_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"34975": {
+"kick": "Πάσχα",
+"big": "Παρίσι",
+"sub": "",
+"slides": [],
+"hero": "Παρίσι",
+"clips": [
+[
+null,
+[
+31513528,
+"https://videos.pexels.com/video-files/31513528/13434592_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Βερσαλλίες",
+[
+28721183,
+"https://videos.pexels.com/video-files/28721183/12460443_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Παρίσι",
+[
+19197245,
+"https://videos.pexels.com/video-files/19197245/19197245-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29720084,
+"https://videos.pexels.com/video-files/29720084/12778685_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31513525,
+"https://videos.pexels.com/video-files/31513525/13434560_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"34636": {
+"kick": "Πάσχα",
+"big": "Ρώμη",
+"sub": "",
+"slides": [],
+"hero": "Ρώμη",
+"clips": [
+[
+null,
+[
+34049703,
+"https://videos.pexels.com/video-files/34049703/14440903_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Βατικανό",
+[
+38785989,
+"https://videos.pexels.com/video-files/38785989/16481667_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Ρώμη",
+[
+36559603,
+"https://videos.pexels.com/video-files/36559603/15501015_2160_3840_25fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+32175559,
+"https://videos.pexels.com/video-files/32175559/13721006_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+36395319,
+"https://videos.pexels.com/video-files/36395319/15434237_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+38405556,
+"https://videos.pexels.com/video-files/38405556/16307830_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"34677": {
+"kick": "Πάσχα",
+"big": "Προβηγκία",
+"sub": "Νίκαια, Μονακό και Μασσαλία",
+"slides": [],
+"hero": "Προβηγκία",
+"clips": [
+[
+null,
+[
+15204407,
+"https://videos.pexels.com/video-files/15204407/15204407-uhd_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Νίκαια",
+[
+39416053,
+"https://videos.pexels.com/video-files/39416053/16782865_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μονακό",
+[
+27808318,
+"https://videos.pexels.com/video-files/27808318/12229236_2160_3840_59fps.mp4",
+0,
+""
+]
+],
+[
+"Μασσαλία",
+[
+34298149,
+"https://videos.pexels.com/video-files/34298149/14530663_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Προβηγκία",
+[
+39200555,
+"https://videos.pexels.com/video-files/39200555/16680072_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+39200565,
+"https://videos.pexels.com/video-files/39200565/16680086_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+31873238,
+"https://videos.pexels.com/video-files/31873238/13576935_2160_3840_60fps.mp4",
+0,
+""
 ]
 ]
 ]
@@ -9917,10 +14513,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [
@@ -9953,10 +14549,10 @@ null,
 [
 null,
 [
-39438148,
-"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
-8,
-"vibrant-evening-at-dotonbori-canal-osaka-39438148"
+37606282,
+"https://videos.pexels.com/video-files/37606282/15939356_2160_3840_30fps.mp4",
+74,
+"explore-osaka-s-shinsekai-with-tsutenkaku-tower-37606282"
 ]
 ],
 [
@@ -9966,6 +14562,213 @@ null,
 "https://videos.pexels.com/video-files/31358763/13381975_1080_1920_60fps.mp4",
 9,
 "scenic-view-of-traditional-japanese-temple-and-garden-31358763"
+]
+]
+]
+},
+"24865": {
+"kick": "",
+"big": "Ινδικός Ωκεανός",
+"sub": "Μαυρίκιος και Σεϋχέλλες",
+"slides": [],
+"hero": "Μαυρίκιος",
+"clips": [
+[
+null,
+[
+34732428,
+"https://videos.pexels.com/video-files/34732428/14723328_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Σεϋχέλλες",
+[
+13424207,
+"https://videos.pexels.com/video-files/13424207/13424207-uhd_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Μαυρίκιος",
+[
+34732422,
+"https://videos.pexels.com/video-files/34732422/14723306_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+29486146,
+"https://videos.pexels.com/video-files/29486146/12692071_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+34732398,
+"https://videos.pexels.com/video-files/34732398/14723282_1080_1920_60fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+10231591,
+"https://videos.pexels.com/video-files/10231591/10231591-hd_1080_1920_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"34084": {
+"kick": "",
+"big": "Βραζιλία & Αργεντινή",
+"sub": "Μπουένος Άιρες, Καταρράκτες Ιγκουασού και Ρίο ντε Τζανέιρο",
+"slides": [],
+"hero": "Ρίο ντε Τζανέιρο",
+"clips": [
+[
+null,
+[
+37595357,
+"https://videos.pexels.com/video-files/37595357/15933704_1440_2560_30fps.mp4",
+0,
+""
+]
+],
+[
+"Μπουένος Άιρες",
+[
+31463613,
+"https://videos.pexels.com/video-files/31463613/13416021_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+"Καταρράκτες Ιγκουασού",
+[
+26156183,
+"https://videos.pexels.com/video-files/26156183/11934525_2160_3840_60fps.mp4",
+0,
+""
+]
+],
+[
+"Ρίο ντε Τζανέιρο",
+[
+30198966,
+"https://videos.pexels.com/video-files/30198966/12948340_2160_3840_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+33068671,
+"https://videos.pexels.com/video-files/33068671/14095896_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35531941,
+"https://videos.pexels.com/video-files/35531941/15053165_1080_1920_30fps.mp4",
+0,
+""
+]
+],
+[
+null,
+[
+35036141,
+"https://videos.pexels.com/video-files/35036141/14841641_2160_3840_30fps.mp4",
+0,
+""
+]
+]
+]
+},
+"25066": {
+"kick": "",
+"big": "Νεπάλ",
+"sub": "Κατμαντού, Ποκάρα και Μάστανγκ",
+"slides": [],
+"hero": "Μάστανγκ",
+"clips": [
+[
+null,
+[
+38506932,
+"https://videos.pexels.com/video-files/38506932/16352874_1080_1920_30fps.mp4",
+41,
+"stunning-himalayan-mountain-landscape-view-38506932"
+]
+],
+[
+"Κατμαντού",
+[
+28863618,
+"https://videos.pexels.com/video-files/28863618/12498237_2160_3840_32fps.mp4",
+16,
+"boudhanath-stupa-tower-in-kathmandu-nepal-28863618"
+]
+],
+[
+"Ποκάρα",
+[
+36079509,
+"https://videos.pexels.com/video-files/36079509/15301213_2160_3840_25fps.mp4",
+13,
+"serene-lake-view-with-vibrant-flowers-36079509"
+]
+],
+[
+"Μάστανγκ",
+[
+36113058,
+"https://videos.pexels.com/video-files/36113058/15314900_1080_1920_60fps.mp4",
+8,
+"scenic-mountain-hike-in-nepalese-landscape-36113058"
+]
+],
+[
+null,
+[
+36059788,
+"https://videos.pexels.com/video-files/36059788/15292592_2160_3840_30fps.mp4",
+22,
+"swayambhunath-stupa-in-kathmandu-nepal-36059788"
+]
+],
+[
+null,
+[
+39458357,
+"https://videos.pexels.com/video-files/39458357/16805901_2160_3840_60fps.mp4",
+30,
+"tranquil-boats-moored-on-serene-lake-in-nepal-39458357"
+]
+],
+[
+null,
+[
+38754553,
+"https://videos.pexels.com/video-files/38754553/16465518_2160_3840_60fps.mp4",
+15,
+"historic-basantapur-durbar-square-in-kathmandu-38754553"
 ]
 ]
 ]
@@ -10152,10 +14955,10 @@ null,
 [
 "Ιμαλάια",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -10360,10 +15163,10 @@ null,
 [
 null,
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -10413,15 +15216,6 @@ null,
 ],
 [
 "Ιμαλάια",
-[
-38246025,
-"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
-20,
-"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
-]
-],
-[
-null,
 [
 38246027,
 "https://videos.pexels.com/video-files/38246027/16240038_1080_1920_30fps.mp4",
@@ -10509,10 +15303,10 @@ null,
 [
 "Ιμαλάια",
 [
-41258295,
-"https://videos.pexels.com/video-files/41258295/17678509_1080_1920_25fps.mp4",
-12,
-"timelapse-of-pokhara-city-and-himalayan-mountains-41258295"
+38246025,
+"https://videos.pexels.com/video-files/38246025/16240033_1080_1920_30fps.mp4",
+20,
+"scenic-timelapse-of-chitkul-india-in-himalayas-38246025"
 ]
 ],
 [
@@ -10540,6 +15334,69 @@ null,
 "https://videos.pexels.com/video-files/37975611/16114620_2160_3840_30fps.mp4",
 24,
 "scenic-shikara-boats-on-dal-lake-kashmir-37975611"
+]
+]
+]
+},
+"25090": {
+"kick": "",
+"big": "Λαντάκ",
+"sub": "",
+"slides": [],
+"hero": "Λαντάκ",
+"clips": [
+[
+null,
+[
+32894328,
+"https://videos.pexels.com/video-files/32894328/14019139_2160_3840_60fps.mp4",
+5,
+"serene-river-flow-in-ladakh-mountains-32894328"
+]
+],
+[
+"Δελχί",
+[
+35974424,
+"https://videos.pexels.com/video-files/35974424/15253808_1080_2320_30fps.mp4",
+10,
+"crowds-at-india-gate-monument-in-delhi-35974424"
+]
+],
+[
+"Λαντάκ",
+[
+32501032,
+"https://videos.pexels.com/video-files/32501032/13858764_1080_1920_30fps.mp4",
+14,
+"scenic-road-trip-in-leh-ladakh-mountain-range-32501032"
+]
+],
+[
+null,
+[
+35460013,
+"https://videos.pexels.com/video-files/35460013/15023326_2160_3840_30fps.mp4",
+8,
+"exploring-humayun-s-tomb-in-delhi-35460013"
+]
+],
+[
+null,
+[
+27975370,
+"https://videos.pexels.com/video-files/27975370/12278585_2160_3840_60fps.mp4",
+10,
+"a-river-running-through-a-valley-with-snow-capped-mountains-27975370"
+]
+],
+[
+null,
+[
+18643963,
+"https://videos.pexels.com/video-files/18643963/18643963-hd_1080_1920_30fps.mp4",
+30,
+"jama-masjid-18643963"
 ]
 ]
 ]
@@ -10631,10 +15488,10 @@ null,
 [
 "Οσάκα",
 [
-14184237,
-"https://videos.pexels.com/video-files/14184237/14184237-hd_1080_1920_60fps.mp4",
-15,
-"osaka-castle-14184237"
+39438148,
+"https://videos.pexels.com/video-files/39438148/16794421_1080_1920_60fps.mp4",
+8,
+"vibrant-evening-at-dotonbori-canal-osaka-39438148"
 ]
 ],
 [

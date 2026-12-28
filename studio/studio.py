@@ -239,7 +239,7 @@ def reel(t, p, music=None):
     for i, it in texts:
         ly, y = layer((W, H), it, 330, 520, 820)
         sd = Image.new('RGBA', (W, H), (4, 16, 28, 0)); m = Image.new('L', (1, H))
-        m.putdata([int(118 * (1 if q < y else max(0, 1 - (q - y) / 420) ** 1.3)) for q in range(H)]); sd.putalpha(m.resize((W, H)))
+        m.putdata([int(96 * (1 if q < y else max(0, 1 - (q - y) / 420) ** 1.3)) for q in range(H)]); sd.putalpha(m.resize((W, H)))
         sd.alpha_composite(ly); f = f'{tmp}/t{i}.png'; sd.save(f, compress_level=1)
         s0, e0 = starts[i] + (.25 if i else .15), starts[i] + D[i] - (X if i < n - 1 else .1)
         a += ['-loop', '1', '-framerate', FPS, '-t', f'{main:.2f}', '-i', f]
@@ -262,7 +262,9 @@ if __name__ == '__main__':
     M = [l.strip() for l in open(os.path.join(ROOT, '..', 'music.txt')) if l.strip()]; bad = 0
     for i in ids:
         try:
-            if mode == 'car': carousel(T[i], P[i])
+            if mode == "car":
+                if P[i].get("slides"): carousel(T[i], P[i])
+            elif not P[i].get("clips"): continue
             else: reel(T[i], P[i], dl(M[int(i) % len(M)], '.mp3'))
             print('OK', mode, i, flush=True)
         except Exception as e:
