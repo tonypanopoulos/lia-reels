@@ -1,0 +1,58 @@
+# Lia's Travel Studio: καρουζέλ (Facebook/Instagram/TikTok), story και reel για κάθε εκδρομή, με την ίδια εμφάνιση.
+# Μόνο με φωτογραφίες και πλάνα που έχουν ελεγχθεί με το μάτι (studio/data/lib.json).
+# Ανεβαίνουν στο release «studio». Το site ΔΕΝ τα χρησιμοποιεί μέχρι να τα εγκρίνει ο Tony.
+name: studio
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Εκδρομές (κενό = όλες όσες έχουν σχέδιο)'
+        default: ''
+      what:
+        description: 'both, car ή reel'
+        default: 'both'
+permissions:
+  contents: write
+concurrency:
+  group: studio
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IDS: ${{ inputs.ids }}
+      WHAT: ${{ inputs.what }}
+      K: ${{ matrix.k }}
+      TOURS: studio/data/tours.json
+      PLAN: studio/data/plan.json
+      OUT: out
+    steps:
+      - uses: actions/checkout@v4
+      - name: Εργαλεία
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip3 install --quiet --break-system-packages pillow
+      - name: Φτιάξιμο
+        run: |
+          python3 - > my.txt <<'P'
+          import json, os
+          p = json.load(open(os.environ['PLAN'])); want = os.environ['IDS'].replace(',', ' ').split() or sorted(p, key=int)
+          print(' '.join([i for i in want if i in p][int(os.environ['K'])::12]))
+          P
+          [ -n "$(tr -d ' \n' < my.txt)" ] || exit 0
+          [ "$WHAT" = reel ] || python3 studio/studio.py car $(cat my.txt) || true
+          if [ "$WHAT" != car ]; then for i in $(cat my.txt); do python3 studio/studio.py reel $i || true; rm -f studio/cache/*.mp4.part; find studio/cache -name '*.mp4' ! -name 'outro*' -size +60M -delete; done; fi
+      - name: Φύλλο ελέγχου και ανέβασμα
+        run: |
+          [ -d out ] || exit 0
+          mkdir -p up; cd out; shopt -s nullglob
+          for i in $(cat ../my.txt); do f=($i-car-*.jpg $i-tt-*.jpg); [ ${#f[@]} -gt 0 ] && zip -q0 ../up/$i-karouzel.zip "${f[@]}"; [ -f $i-reel.mp4 ] && cp $i-reel.mp4 ../up/; done
+          cd ..
+          for r in up/*-reel.mp4; do ffmpeg -v error -y -i $r -vf "fps=1/2.6,scale=150:-2,tile=9x1:padding=2" -frames:v 1 up/$(basename $r .mp4)-check.jpg; done
+          gh release view studio -R ${{ github.repository }} > /dev/null 2>&1 || gh release create studio -R ${{ github.repository }} --prerelease --title "Studio για έλεγχο" --notes "Καρουζέλ και reels. Δεν χρησιμοποιούνται από το site μέχρι έγκριση." || true
+          for f in up/*; do gh release upload studio "$f" --clobber -R ${{ github.repository }} || (sleep 5; gh release upload studio "$f" --clobber -R ${{ github.repository }}); done
