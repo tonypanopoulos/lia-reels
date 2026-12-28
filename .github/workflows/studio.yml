@@ -46,7 +46,7 @@ jobs:
           P
           [ -n "$(tr -d ' \n' < my.txt)" ] || exit 0
           [ "$WHAT" = reel ] || python3 studio/studio.py car $(cat my.txt) || true
-          if [ "$WHAT" != car ]; then for i in $(cat my.txt); do python3 studio/studio.py reel $i || true; rm -f studio/cache/*.mp4.part; find studio/cache -name '*.mp4' ! -name 'outro*' -size +60M -delete; done; fi
+          if [ "$WHAT" != car ]; then for i in $(cat my.txt); do python3 studio/studio.py reel $i || true; rm -f studio/cache/*.mp4.part; find studio/cache -name '*.mp4' ! -name 'outro*' -size +60M -delete 2>/dev/null || true; done; fi
       - name: Φύλλο ελέγχου και ανέβασμα
         run: |
           [ -d out ] || exit 0
