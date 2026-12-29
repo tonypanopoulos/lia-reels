@@ -76,7 +76,8 @@ function go(){
  var box=document.createElement('div');box.id='lcar';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Καρουζέλ');
  box.innerHTML='<div class="h"><b></b><button class="x" type="button" aria-label="Κλείσιμο">&times;</button></div><div class="tb"><button type="button" data-k="car">Facebook / Instagram</button><button type="button" data-k="tt">TikTok</button></div><div class="w"><button class="n p" type="button" aria-label="Προηγούμενη">&#8249;</button><div class="r"></div><button class="n f" type="button" aria-label="Επόμενη">&#8250;</button></div><div class="k" aria-live="polite"></div><div class="a"><a class="one" download>Λήψη εικόνας</a><a class="all" download>Λήψη όλων (zip)</a></div>';
  document.body.appendChild(box);
- var q=function(s){return box.querySelector(s);},R=q('.r'),id=0,k='car',i=0,back=null;
+<?php if ( function_exists( 'lia_rl_all' ) && ! lia_rl_all() ) { /* 29/12/2026: χωρίς reels εκδρομών το φίλτρο «Reel» δεν έχει νόημα */ ?> [].forEach.call(document.querySelectorAll('select[name="reel"]'),function(s){var l=s.closest('label');if(l)l.style.display='none';});
+<?php } ?> var q=function(s){return box.querySelector(s);},R=q('.r'),id=0,k='car',i=0,back=null;
  function info(){q('.k').textContent=(i+1)+' από 5'+(i?' · '+C[id].s[i]:' · Εξώφυλλο');var o=q('.one');o.href=url(id,k,i+1);o.setAttribute('download','lias-travel-'+id+'-'+k+'-'+(i+1)+'.jpg');q('.p').style.visibility=i?'visible':'hidden';q('.f').style.visibility=i<4?'visible':'hidden';}
  function to(n,s){i=Math.max(0,Math.min(4,n));R.scrollTo({left:i*R.clientWidth,behavior:s?'smooth':'auto'});info();}
  function draw(){R.innerHTML='';for(var n=1;n<6;n++){var d=document.createElement('div'),m=document.createElement('img');m.src=url(id,k,n);m.alt=n>1?C[id].s[n-1]:'Εξώφυλλο';d.appendChild(m);R.appendChild(d);}
