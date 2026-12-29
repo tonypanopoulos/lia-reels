@@ -11,6 +11,9 @@ on:
   push:
     branches: [main]
     paths: ['reels.js', 'render.js', 'video.js', 'outro.js', 'logo-hd.png', 'tools/shake.py', 'services.json', 'cityreel.js', 'places.txt', 'city-bad.txt', 'px-cache.json', 'tools/cityplan.js', 'scripts/**']
+# 29/12/2026 Tony: τα reels εκδρομών σταμάτησαν (λάθος πλάνα, ίδια κείμενα). Οι υπηρεσίες συνεχίζουν. Για επαναφορά: TOURS: 'on'
+env:
+  TOURS: 'off'
 permissions:
   contents: write
 concurrency:
@@ -30,7 +33,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh release download reels -p manifest.json -O prev.json -R ${{ github.repository }} || echo '{}' > prev.json
       - name: Πλάνα ανά τόπο (reels 20″ εκδρομών)
-        run: node tools/cityplan.js 5 || echo '{}' > cityplan.json
+        run: '[ "$TOURS" = off ] && echo "{}" > cityplan.json || node tools/cityplan.js 5 || echo "{}" > cityplan.json'
       - uses: actions/upload-artifact@v4
         with:
           name: input

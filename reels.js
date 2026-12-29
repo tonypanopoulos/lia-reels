@@ -136,7 +136,7 @@ async function clipsOf(urls) {
     return out;
   };
   const SVCS = JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf8')).map((s, i) => ({ ...s, clips: s.own ? ((feed.svc || {})['svc-' + s.slug] || []) : s.clipIds ? byIds(s.clipIds) : pickMix(s, i) }));
-  const jobs = [...SVCS.map(s => ({ kind: 'svc', key: 'svc-' + s.slug + '-reel.mp4', s })), ...feed.tours.map(t => ({ kind: 'tour', key: t.id + '-reel.mp4', t }))];
+  const jobs = [...SVCS.map(s => ({ kind: 'svc', key: 'svc-' + s.slug + '-reel.mp4', s })), ...(process.env.TOURS === 'off' ? [] : feed.tours).map(t => ({ kind: 'tour', key: t.id + '-reel.mp4', t }))];
   for (const [ix, j] of jobs.entries()) {
     if (ix % SN !== SK) continue;
     if (feed._only && !(j.kind === 'svc' ? feed._only.includes(j.s.slug) : feed._only.includes(j.t.id))) continue;
