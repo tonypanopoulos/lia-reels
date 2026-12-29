@@ -102,7 +102,7 @@ def dur_text(s):
 
 def price_text(t):
     p = f"{int(round(t['price'])):,}".replace(',', '.') + '€'
-    tail = ' με φόρους' if t.get('kind') == 'Αεροπορικώς' else ' το άτομο'
+    tail = ' ' + t.get('air', 'με φόρους') if t.get('kind') == 'Αεροπορικώς' else ' το άτομο'
     return ('από ' if t.get('varies') else '') + p + tail
 
 
