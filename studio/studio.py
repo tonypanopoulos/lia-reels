@@ -47,9 +47,16 @@ def upper(s):
     return unicodedata.normalize('NFC', s).upper()
 
 
+def tie(s):
+    """Κρατά ενωμένα ονόματα και ημερομηνίες όταν αλλάζει η γραμμή (Χόι Αν, 14 Μαρτίου)."""
+    nb = '\u00a0'
+    s = re.sub(r'(\d) (?=[Α-Ω][α-ωίϊΐόάέύϋΰήώ]+ου)', r'\1' + nb, s)
+    return re.sub('Χονγκ Κονγκ|Χόι Αν|Νιν Μπιν|Πι Πι|Ελ Νίδο|Κο Σαμούι|Άνγκορ Βατ|Πνομ Πενχ|Τάνα Λοτ|Ταζ Μαχάλ|Τσιάνγκ Ράι|Κουάνγκ Σι|Σαιν Μόριτζ|Όρος Φούτζι|Σινικό Τείχος|Φατεχπούρ Σικρί|Κόλπος Χαλόνγκ|Λίμνη \\w+|της Κίνας|της Τίγρης|του Ρήνου', lambda m: m[0].replace(' ', nb), s)
+
+
 def wrap(s, f, maxw):
     L = []
-    for w in s.split():
+    for w in tie(s).split(' '):  # το αδιάσπαστο κενό κρατά ενωμένα ονόματα όπως «Χόι Αν»
         if L and f.getlength(L[-1] + ' ' + w) <= maxw:
             L[-1] += ' ' + w
         else:
@@ -155,7 +162,7 @@ def shade(im, y_end, strong):
 def cover_items(t, p):
     L = [('logo', 230, 40)]
     if p.get('kick'): L.append((p['kick'], 46, 36, 700, WHITE, 1, 1.25, 6))
-    L.append((upper(p['big']), 150, 78, 850, WHITE, 2, 1.12, 26))
+    L.append((upper(tie(p['big'])), 150, 78, 850, WHITE, 2, 1.12, 26))
     if p.get('sub'): L.append((p['sub'], 44, 36, 600, WHITE, 2, 1.32, 16))
     L.append((dates_text(t['dates']), 42, 34, 700, GOLD, 2, 1.32, 4))
     L.append((info_line(t), 42, 34, 600, WHITE, 1, 1.32, 0))
@@ -229,7 +236,7 @@ def reel(t, p, music=None):
     texts = []
     for i, (cap, *_) in enumerate(clips):
         if i == 0:
-            it = ([(p['kick'], 50, 40, 700, WHITE, 1, 1.25, 4)] if p.get('kick') else []) + [(upper(p['big']), 140, 76, 850, WHITE, 2, 1.1, 14)]
+            it = ([(p['kick'], 50, 40, 700, WHITE, 1, 1.25, 4)] if p.get('kick') else []) + [(upper(tie(p['big'])), 140, 76, 850, WHITE, 2, 1.1, 14)]
             if dur_text(t.get('dur')): it.append((dur_text(t['dur']) + (' εκδρομή' if dur_text(t['dur']).endswith('μερη') else ''), 52, 40, 600, WHITE, 1, 1.3, 0))
         elif i == n - 1:
             it = [(dates_text(t['dates']), 58, 42, 750, GOLD, 2, 1.28, 12), (price_text(t)[0].upper() + price_text(t)[1:], 64, 46, 800, WHITE, 1, 1.25, 0)]
